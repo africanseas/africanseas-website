@@ -2,411 +2,367 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Africanseas Freight Forwarders</title>
-<meta name="claude:search" content="A luxury, minimalist company website for a global freight forwarder headquartered in Durban. A rotating dot globe with shipping routes opens the page, then a container ship sails across a dusk sea and a truck drives across the landscape as the visitor scrolls. Charcoal, taupe and off-white with classic serif headings and clean San Francisco style text; sections for services, routes, process and a quote request form.">
-<meta name="description" content="Africanseas Freight Forwarders: sea freight, road freight, imports and customs clearance, and machinery exports between ports and cities worldwide, from a head office in Durban, South Africa.">
-<meta name="theme-color" content="#222222">
+<meta name="description" content="Africanseas Freight Forwarders: sea freight, cross-border road freight, imports and customs clearance, machinery exports and licensed fuel supply, from a head office in Durban, South Africa.">
+<meta name="theme-color" content="#0A2328">
 <link rel="icon" href="assets/favicon.png">
+<link rel="preload" as="image" href="assets/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--ch:#222;--ch2:#1b1a19;--tp:#847266;--lt:#9C8F86;--ow:#F4F0EC;--serif:"Cormorant Garamond",Cormorant,Garamond,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,"Helvetica Neue",Arial,sans-serif;--g:max(5vw,18px)}
+:root{color-scheme:dark;--abyss:#0A2328;--deep:#0F3A40;--sea:#7FB2AC;--brass:#C9A66B;--brass2:#E2C48E;--taupe:#847266;--shell:#F4F0EC;--ink:#15110E;
+--serif:"Cormorant Garamond",Cormorant,Garamond,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Helvetica Neue",Arial,sans-serif;
+--g:max(5vw,18px);--glass:rgba(255,255,255,.09);--line:rgba(255,255,255,.18);--blur:saturate(150%) blur(18px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--ch);color:var(--ow);font:17px/1.6 var(--sans);letter-spacing:-.005em;overflow-x:clip;-webkit-font-smoothing:antialiased}
-img,svg,canvas{display:block;max-width:100%}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--abyss);color:var(--shell);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0}
-h1{font-size:clamp(42px,5.8vw,80px);letter-spacing:-.01em}
-h2{font-size:clamp(34px,4.2vw,58px)}
-h3{font-size:clamp(24px,2.2vw,30px)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.04;margin:0;letter-spacing:-.005em}
+h1{font-size:clamp(46px,7vw,104px)}
+h2{font-size:clamp(36px,4.6vw,64px)}
+h3{font-size:clamp(25px,2.3vw,32px)}
 p{margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding-inline:var(--g)}
-.band{padding-block:clamp(72px,10vw,140px)}
-.lede{font-size:clamp(16px,1.3vw,18px);color:#d9d1ca;max-width:56ch}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border:1px solid var(--tp);text-decoration:none;font:500 14px/1 var(--sans);letter-spacing:0;transition:background .3s,color .3s}
-.btn.fill{background:var(--tp);color:var(--ow);border-color:var(--tp)}
-.btn:hover,.btn:focus-visible{background:var(--ow);color:var(--ch);border-color:var(--ow)}
-:focus-visible{outline:2px solid var(--lt);outline-offset:3px}
+.band{padding-block:clamp(80px,11vw,150px)}
+.lede{font-size:clamp(17px,1.35vw,19px);color:rgba(244,240,236,.86);max-width:56ch}
+.glass{background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 24px 60px rgba(0,0,0,.28);border-radius:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;text-decoration:none;font:600 15px/1 var(--sans);border:1px solid rgba(255,255,255,.35);color:var(--shell);background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .25s,color .25s,border-color .25s;cursor:pointer}
+.btn:hover,.btn:focus-visible{background:var(--shell);color:var(--ink);border-color:var(--shell)}
+.btn.gold{background:linear-gradient(135deg,var(--brass2),var(--brass));color:var(--ink);border-color:transparent}
+.btn.gold:hover,.btn.gold:focus-visible{background:var(--shell)}
+:focus-visible{outline:2px solid var(--brass2);outline-offset:3px}
 
 /* header */
-header{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
-header.solid{background:rgba(27,26,25,.94);border-color:rgba(132,114,102,.3)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img{width:42px;height:42px;border-radius:50%;box-shadow:0 0 0 1px rgba(156,143,134,.55)}
-.brand span{font:600 21px/1 var(--serif);letter-spacing:-.01em}
-.brand .wm{font:600 21px/1 var(--serif);letter-spacing:.12em;white-space:nowrap}.brand .wm em{font-style:normal;font-weight:400;color:#cfc3b9}
-@media(max-width:420px){.brand .wm{font-size:15px;letter-spacing:.06em}.brand img{width:36px;height:36px}}
-.links{display:flex;gap:34px;align-items:center}
-.links a{text-decoration:none;font-size:14px;color:#e6dfd8}
-.links a:hover{color:var(--ow)}
-.links .btn{min-height:42px;padding:0 20px}
-#menu{display:none;background:none;border:1px solid rgba(156,143,134,.5);color:var(--ow);width:46px;height:46px;cursor:pointer;font:500 13px var(--sans)}
-@media(max-width:860px){
+header{position:fixed;top:12px;left:0;right:0;z-index:50;padding-inline:var(--g)}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px;padding:0 10px 0 14px;border-radius:999px;transition:background .3s;background:rgba(10,35,40,.5)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.brand img{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.3)}
+.brand span{font:600 20px/1 var(--serif);letter-spacing:.14em}
+.links{display:flex;gap:30px;align-items:center}
+.links a{text-decoration:none;font-size:15px;color:rgba(244,240,236,.88)}
+.links a:hover{color:#fff}
+.links .btn{min-height:44px;padding:0 22px;color:var(--ink)}
+#menu{display:none;background:rgba(255,255,255,.1);border:1px solid var(--line);color:var(--shell);height:44px;padding:0 18px;border-radius:999px;font:600 14px var(--sans);cursor:pointer}
+@media(max-width:900px){
  #menu{display:block}
- .links{position:fixed;inset:72px 0 auto;flex-direction:column;align-items:stretch;gap:0;background:#1b1a19;padding:8px var(--g) 24px;border-bottom:1px solid rgba(132,114,102,.3);transform:translateY(-130%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
- .links.open{transform:none}
- .links a{padding:16px 0;border-bottom:1px solid rgba(132,114,102,.2);font-size:17px}
- .links .btn{margin-top:18px;justify-content:center;border-bottom:1px solid var(--tp)}
+ .links{position:fixed;top:86px;left:var(--g);right:var(--g);flex-direction:column;align-items:stretch;gap:0;padding:10px 20px 20px;border-radius:22px;background:rgba(10,35,40,.82);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--line);opacity:0;transform:translateY(-10px);pointer-events:none;transition:opacity .3s,transform .3s}
+ .links.open{opacity:1;transform:none;pointer-events:auto}
+ .links a{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:17px}
+ .links .btn{margin-top:16px;border-bottom:0}
 }
 
 /* hero */
-.hero{min-height:100vh;min-height:100svh;display:grid;align-items:center;padding-top:72px;background:radial-gradient(120% 90% at 78% 45%,#2e2b29 0%,#222 45%,#1a1918 100%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;width:100%}
-.hero h1 em{font-style:italic;color:#cfc3b9}
-.hero .lede{margin:28px 0 38px}
-.cta{display:flex;flex-wrap:wrap;gap:14px}
-.globe{position:relative;aspect-ratio:1;width:100%;max-width:620px;justify-self:center}
-.globe canvas{width:100%;height:100%}
-.ports{margin-top:clamp(40px,6vw,72px);padding-top:22px;border-top:1px solid rgba(132,114,102,.35);display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--lt)}
-.cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:13px;color:var(--lt);display:flex;flex-direction:column;align-items:center;gap:8px}
-.cue i{width:1px;height:38px;background:linear-gradient(var(--tp),transparent);animation:cue 2.2s ease-in-out infinite}
-@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.globe{max-width:min(88vw,460px);order:-1;margin-top:12px}.cue{display:none}}
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,35,40,.35) 0%,rgba(10,35,40,.05) 35%,rgba(10,35,40,.55) 70%,var(--abyss) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(36px,7vh,80px);padding-top:120px}
+.hero h1{max-width:12ch;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.hero .lede{margin:24px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{margin-top:clamp(36px,6vh,64px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.chips a{padding:18px 20px;text-decoration:none;border-radius:18px;display:block;transition:background .25s}
+.chips a:hover{background:rgba(255,255,255,.16)}
+.chips b{display:block;font:500 22px/1.1 var(--serif)}
+.chips small{display:block;font-size:14px;color:rgba(244,240,236,.75);margin-top:4px}
+@media(max-width:760px){.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.chips a{padding:14px 16px}.chips b{font-size:20px}}
 
-/* intro band */
-.intro{background:var(--ow);color:var(--ch)}
-.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
-.intro p{font-size:17px;color:#4a4440;max-width:58ch}
-.intro p+p{margin-top:16px}
-@media(max-width:860px){.intro .wrap{grid-template-columns:minmax(0,1fr)}}
+/* intro */
+.intro{background:linear-gradient(180deg,var(--abyss),var(--deep))}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.intro p+p{margin-top:18px}
+.intro .pic{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.intro .pic img{width:100%;height:100%;object-fit:cover}
+.intro .pic .glass{position:absolute;left:18px;right:18px;bottom:18px;padding:18px 20px;border-radius:18px}
+.intro .pic b{font:500 26px/1.1 var(--serif);display:block}
+.intro .pic small{font-size:14px;color:rgba(244,240,236,.8)}
+@media(max-width:860px){.intro .wrap{grid-template-columns:minmax(0,1fr)}.intro .pic{aspect-ratio:4/3}}
 
 /* scroll scenes */
-.scene{position:relative}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.cards{position:relative;z-index:3;margin-top:-100vh;margin-top:-100svh}
-.card{min-height:100vh;min-height:100svh;padding:clamp(96px,17vh,170px) var(--g) 0;display:flex;align-items:flex-start}
-@media(max-width:700px){.card{padding-top:88px}.card>div{padding:20px 20px 22px}.card h3{font-size:24px}.card p{font-size:15px}.ship{--sw:120vw!important}.truck{--tw:118vw!important}.sea .sun{right:8%}}
-.card>div{max-width:460px;padding:clamp(24px,3vw,36px);background:rgba(27,26,25,.8);border:1px solid rgba(156,143,134,.28)}
-.card .k{font-size:13px;color:var(--lt);margin-bottom:14px}
+.scene{position:relative;height:440vh;height:440svh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000}
+.stage video,.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage::after{content:"";position:absolute;inset:0;pointer-events:none}
+.sea .stage::after{background:linear-gradient(90deg,rgba(10,35,40,.55),rgba(10,35,40,0) 55%),linear-gradient(0deg,rgba(10,35,40,.6),transparent 30%)}
+.road .stage::after{background:linear-gradient(90deg,rgba(21,17,14,.45),rgba(21,17,14,0) 55%),linear-gradient(0deg,rgba(21,17,14,.55),transparent 28%)}
+.cards{position:absolute;inset:0;z-index:3}
+.card{height:100vh;height:100svh;display:flex;align-items:center;padding:96px var(--g) 90px}
+.card>div{max-width:470px;padding:clamp(24px,2.6vw,36px)}
+.card .k{font-size:14px;color:var(--brass2);font-weight:600;margin-bottom:12px}
 .card h3{margin-bottom:14px}
-.card p{color:#ddd5ce;font-size:16px}
-.card ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px;color:#cfc6be}
-.card li{padding-left:18px;position:relative}
-.card li::before{content:"";position:absolute;left:0;top:.75em;width:8px;height:1px;background:var(--tp)}
-.card.end{min-height:70vh;min-height:70svh}
-.lay{position:absolute;left:0;will-change:transform}
-.route{position:absolute;left:var(--g);right:var(--g);bottom:max(18px,env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:14px;font-size:13px;color:var(--lt);z-index:2}
-.route b{font-weight:500;color:var(--ow);white-space:nowrap}
-.route .ln{flex:1;height:1px;background:rgba(156,143,134,.4);position:relative}
-.route .ln i{position:absolute;left:0;top:-4px;width:9px;height:9px;border-radius:50%;background:var(--ow);box-shadow:0 0 0 4px rgba(244,240,236,.15)}
+.card p{color:rgba(244,240,236,.9);font-size:16px}
+.card ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px;color:rgba(244,240,236,.85)}
+.card li{padding-left:20px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--brass)}
+.meter{position:absolute;left:var(--g);right:var(--g);bottom:max(22px,env(safe-area-inset-bottom));z-index:4;display:flex;align-items:center;gap:14px;font-size:14px;font-weight:500}
+.meter .ln{flex:1;height:2px;border-radius:2px;background:rgba(255,255,255,.25);overflow:hidden}
+.meter .ln i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brass2),var(--brass))}
+@media(max-width:700px){.sea .card{align-items:flex-end;padding-bottom:84px}.road .card{align-items:flex-start;padding-top:96px}.card>div{padding:20px}.card h3{font-size:25px}.card p{font-size:15px}
+ .sea .stage::after{background:linear-gradient(0deg,rgba(10,35,40,.75),transparent 55%)}.road .stage::after{background:linear-gradient(180deg,rgba(21,17,14,.6),transparent 50%)}}
 
-/* sea */
-.sea .sky{position:absolute;inset:0 0 30% 0;background:linear-gradient(#141312 0%,#262321 38%,#5c4f47 78%,#9a8478 100%)}
-.sea .stars{position:absolute;inset:0 0 50% 0;background-image:radial-gradient(1px 1px at 12% 18%,#f4f0ec 50%,transparent 51%),radial-gradient(1px 1px at 34% 9%,#f4f0ec 50%,transparent 51%),radial-gradient(1px 1px at 58% 22%,#cfc3b9 50%,transparent 51%),radial-gradient(1.4px 1.4px at 76% 12%,#f4f0ec 50%,transparent 51%),radial-gradient(1px 1px at 88% 28%,#cfc3b9 50%,transparent 51%),radial-gradient(1px 1px at 46% 31%,#cfc3b9 50%,transparent 51%),radial-gradient(1px 1px at 22% 36%,#f4f0ec 50%,transparent 51%),radial-gradient(1px 1px at 95% 6%,#f4f0ec 50%,transparent 51%);opacity:.7}
-.sea .sun{position:absolute;right:16%;top:calc(70% - 7vmin);width:14vmin;height:14vmin;border-radius:50%;background:radial-gradient(circle,#f6eee6 0%,#e9d9cb 45%,rgba(233,217,203,0) 70%)}
-.sea .water{position:absolute;inset:70% 0 0 0;background:linear-gradient(#5a4d45 0%,#2a2725 30%,#1a1918 100%)}
-.sea .glint{position:absolute;right:calc(16% - 4vmin);width:22vmin;top:70%;height:22%;background:repeating-linear-gradient(transparent 0 9px,rgba(244,232,220,.35) 9px 11px);-webkit-mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);opacity:.6}
-.port{width:clamp(640px,92vw,1500px);top:calc(70% - clamp(640px,92vw,1500px)*.25)}
-.ship{--sw:clamp(340px,58vw,900px);width:var(--sw);top:calc(70% - var(--sw)*.246);z-index:1}
-.wave{position:absolute;left:0;width:200%;will-change:transform}
-.wave svg{width:100%;height:100%}
-.w1{top:calc(70% - 1.2vh);height:5vh}
-.w2{top:calc(70% + 1vh);height:9vh;z-index:1}
-.w3{top:calc(70% + 6vh);height:30vh;z-index:2}
-
-/* road */
-.road{color:var(--ch)}
-.road .sky{position:absolute;inset:0;background:linear-gradient(#efe8e1 0%,#f4f0ec 55%,#e8ddd3 100%)}
-.road .sun{position:absolute;left:62%;top:14%;width:16vmin;height:16vmin;border-radius:50%;background:#e6d3c3}
-.hill{position:absolute;left:0;width:200%;will-change:transform}
-.hill svg{width:100%;height:100%}
-.h1{top:44%;height:22%}
-.h2{top:50%;height:26%}
-.h3{top:58%;height:22%}
-.asphalt{position:absolute;inset:76% 0 0 0;background:#2b2927}
-.asphalt::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:#847266}
-.dash{position:absolute;left:0;right:0;top:calc(76% + (24% - 4px)*.42);height:4px;background:repeating-linear-gradient(90deg,#f4f0ec 0 70px,transparent 70px 150px);will-change:background-position}
-.signs{top:0;height:100%;width:100%}
-.sign{position:absolute;bottom:24%;display:flex;flex-direction:column;align-items:center}
-.sign b{display:block;background:#222;color:#f4f0ec;font:500 clamp(14px,1.4vw,18px)/1 var(--serif);padding:10px 16px 9px;white-space:nowrap;border:2px solid #f4f0ec;outline:1px solid #222}
-.sign b small{display:block;font:400 11px/1.4 var(--sans);color:#cfc3b9;margin-top:4px}
-.sign i{width:4px;height:clamp(40px,8vh,80px);background:#3b3633}
-.truck{--tw:clamp(340px,58vw,880px);width:var(--tw);top:calc(87% - var(--tw)*.282);z-index:1}
-.road .card>div{background:rgba(244,240,236,.92);border-color:rgba(132,114,102,.45)}
-.road .card p{color:#4a4440}
-.road .card .k{color:var(--tp)}
-.road .card ul{color:#5a524c}
-.road .route{color:#cfc3b9}
+/* fuel */
+.fuel{position:relative;overflow:hidden;background:var(--ink)}
+.fuel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.fuel::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(21,17,14,.1),rgba(21,17,14,.55) 55%,rgba(21,17,14,.8))}
+.fuel .wrap{position:relative;z-index:2;display:flex;justify-content:flex-end}
+.fuel .glass{max-width:600px;padding:clamp(26px,3.4vw,48px)}
+.fuel h2{margin-bottom:18px}
+.lic{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.lic span{padding:8px 14px;border-radius:999px;font-size:14px;background:rgba(201,166,107,.18);border:1px solid rgba(226,196,142,.45);color:var(--brass2)}
+.uses{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;font-size:15px}
+.uses li{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.fuel .note{margin-top:20px;font-size:15px;color:rgba(244,240,236,.82)}
+@media(max-width:860px){.fuel>img{position:relative;height:56vw;min-height:260px}.fuel::before{display:none}.fuel .wrap{margin-top:-90px;padding-bottom:70px}.uses{grid-template-columns:minmax(0,1fr)}.fuel{padding-top:0}}
 
 /* services */
-.svc{background:var(--ow);color:var(--ch)}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 60px;margin-bottom:clamp(40px,6vw,72px)}
-.head p{max-width:46ch;color:#5a524c}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #d8cec5;border-left:1px solid #d8cec5}
-.grid article{padding:clamp(26px,3vw,40px);border-right:1px solid #d8cec5;border-bottom:1px solid #d8cec5;transition:background .35s}
-.grid article:hover{background:#ebe4dd}
-.grid svg{width:44px;height:44px;margin-bottom:26px;stroke:var(--tp);fill:none;stroke-width:1.3}
-.grid h3{margin-bottom:12px}
-.grid p{color:#5a524c;font-size:15px}
+.svc{position:relative;overflow:hidden}
+.svc>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.svc::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,35,40,.92),rgba(15,58,64,.78) 50%,rgba(10,35,40,.95))}
+.svc .wrap{position:relative;z-index:2}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 60px;margin-bottom:clamp(36px,5vw,64px)}
+.head p{max-width:46ch;color:rgba(244,240,236,.82)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid article{padding:clamp(24px,2.6vw,34px);transition:background .25s,transform .25s}
+.grid article:hover{background:rgba(255,255,255,.14)}
+.grid svg{width:42px;height:42px;margin-bottom:22px;stroke:var(--brass2);fill:none;stroke-width:1.4}
+.grid h3{font-size:clamp(23px,2vw,28px);margin-bottom:10px}
+.grid p{color:rgba(244,240,236,.84);font-size:15px}
 @media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
 
+/* founder */
+.founder{background:var(--shell);color:var(--ink)}
+.founder .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.portrait{position:relative}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:28px;box-shadow:0 40px 80px rgba(15,58,64,.25)}
+.portrait::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border-radius:32px;background:linear-gradient(135deg,var(--sea),var(--deep));z-index:0}
+.portrait img{position:relative;z-index:1}
+.founder .role{font-size:15px;font-weight:600;color:var(--taupe);margin:14px 0 26px}
+.founder p.t{font-size:18px;color:#3e3732;max-width:58ch}
+.founder p.t+p.t{margin-top:16px}
+.founder .sig{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+.founder .sig span{padding:10px 16px;border-radius:999px;background:#e8e1da;font-size:14px;color:#3e3732}
+@media(max-width:860px){.founder .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:420px;margin-left:14px}}
+
 /* routes */
-.routes{background:var(--ch2)}
-.routes .head p{color:#cfc6be}
-.regions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
-.regions h3{font-size:clamp(22px,2vw,28px);padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid rgba(132,114,102,.5)}
-.regions ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;color:#d9d1ca}
-.regions li span{color:var(--lt);font-size:13px;margin-left:6px}
+.routes{background:linear-gradient(180deg,var(--deep),var(--abyss))}
+.regions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.regions>div{padding:26px}
+.regions h3{font-size:clamp(23px,2vw,28px);margin-bottom:16px;color:var(--brass2)}
+.regions ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;color:rgba(244,240,236,.9);font-size:16px}
+.regions li span{color:var(--sea);font-size:14px;margin-left:6px}
 @media(max-width:960px){.regions{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.regions{grid-template-columns:minmax(0,1fr)}}
 
 /* process */
-.proc{background:var(--ch)}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);counter-reset:s;position:relative}
-.steps li{position:relative;padding-top:58px}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border:1px solid var(--tp);border-radius:50%;display:grid;place-items:center;font:500 16px/1 var(--sans);color:var(--ow);background:var(--ch);z-index:1}
-.steps li::after{content:"";position:absolute;top:20px;left:40px;right:calc(-1 * clamp(20px,3vw,40px));height:1px;background:rgba(132,114,102,.5)}
-.steps li:last-child::after{display:none}
-.steps h3{font-size:clamp(22px,2vw,27px);margin-bottom:10px}
-.steps p{color:#cfc6be;font-size:15px}
-@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding:0 0 0 64px;min-height:64px}.steps li::after{left:20px;top:40px;bottom:calc(-1 * clamp(20px,3vw,40px));right:auto;width:1px;height:auto}}
+.proc{background:var(--abyss)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{padding:28px 24px;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;margin-bottom:20px;font:600 18px/1 var(--sans);color:var(--ink);background:linear-gradient(135deg,var(--brass2),var(--brass))}
+.steps h3{font-size:clamp(22px,1.9vw,27px);margin-bottom:10px}
+.steps p{color:rgba(244,240,236,.82);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
 
 /* credentials */
-.cred{background:var(--tp);color:var(--ow)}
-.cred .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);align-items:start}
+.cred{background:linear-gradient(135deg,#b8945c,var(--brass) 40%,#a8844f);color:var(--ink)}
+.cred .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:start;padding-block:clamp(56px,7vw,90px)}
 .cred h2{font-size:clamp(30px,3vw,42px)}
-.cred dt{font-size:13px;color:#efe6de;margin-bottom:6px}
-.cred dd{margin:0;font:500 clamp(19px,1.6vw,23px)/1.25 var(--sans);letter-spacing:-.01em}
-@media(max-width:960px){.cred .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.cred h2{grid-column:1/-1}}
-@media(max-width:480px){.cred .wrap{grid-template-columns:minmax(0,1fr)}}
+.cred dl{margin:0}
+.cred dt{font-size:14px;color:#3c2f1f;margin-bottom:6px}
+.cred dd{margin:0;font:600 clamp(18px,1.5vw,21px)/1.25 var(--sans)}
+@media(max-width:1000px){.cred .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.cred h2{grid-column:1/-1}}
 
 /* contact */
-.contact{background:radial-gradient(90% 80% at 15% 20%,#2c2927,#1b1a19 70%)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,96px)}
-.contact .lede{margin:22px 0 40px}
-.info{display:grid;gap:22px}
-.info div{border-top:1px solid rgba(132,114,102,.35);padding-top:16px}
-.info small{display:block;font-size:13px;color:var(--lt);margin-bottom:4px}
-.info a,.info span{font:500 clamp(17px,1.4vw,20px)/1.4 var(--sans);text-decoration:none;color:var(--ow);overflow-wrap:anywhere}
-.info a:hover{color:#cfc3b9}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;background:rgba(244,240,236,.04);border:1px solid rgba(132,114,102,.35);padding:clamp(22px,3vw,40px)}
-form h3{grid-column:1/-1;margin-bottom:4px}
-label{display:grid;gap:8px;font-size:13px;color:var(--lt)}
+.contact{position:relative;overflow:hidden}
+.contact>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.contact::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,35,40,.92),rgba(10,35,40,.6))}
+.contact .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,90px);align-items:start}
+.contact .lede{margin:22px 0 36px}
+.info{display:grid;gap:12px}
+.info div{padding:16px 20px;border-radius:16px}
+.info small{display:block;font-size:14px;color:var(--brass2);font-weight:600;margin-bottom:2px}
+.info a,.info span{font-size:18px;text-decoration:none;overflow-wrap:anywhere}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:clamp(22px,3vw,40px)}
+form h3{grid-column:1/-1}
+label{display:grid;gap:7px;font-size:14px;font-weight:500;color:rgba(244,240,236,.9)}
 label.full{grid-column:1/-1}
-input,select,textarea{font:16px/1.4 var(--sans);color:var(--ow);background:#1b1a19;border:1px solid rgba(156,143,134,.4);padding:13px 14px;border-radius:0;width:100%;min-height:48px}
+input,select,textarea{font:16px/1.4 var(--sans);color:var(--shell);background:rgba(10,35,40,.55);border:1px solid rgba(255,255,255,.22);padding:13px 14px;border-radius:12px;width:100%;min-height:50px}
+select option{color:#111}
 textarea{min-height:110px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ow)}
-form .btn{grid-column:1/-1;justify-content:center;cursor:pointer}
-#sent{grid-column:1/-1;font-size:14px;color:#cfc3b9;min-height:1em}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brass2);box-shadow:0 0 0 3px rgba(226,196,142,.25)}
+form .btn{grid-column:1/-1}
+#sent{grid-column:1/-1;font-size:15px;color:var(--brass2);min-height:1em}
 @media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
 
-footer{background:#151413;color:var(--lt);font-size:13px}
+footer{background:#061619;color:rgba(244,240,236,.7);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;padding-block:36px}
-footer .brand span{color:var(--ow)}footer .brand .wm{font-size:19px}
-footer .brand img{width:36px;height:36px}
+footer .brand span{color:var(--shell);font-size:18px}
+footer .brand img{width:34px;height:34px}
 
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cue i{animation:none}*{transition:none!important}}
+@media(max-width:700px){:root{--blur:saturate(140%) blur(12px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.scene{height:auto}.stage{position:relative;height:70vh}.cards{position:relative}.card{height:auto;padding-block:24px}}
 </style>
 </head>
 <body>
 
-<header id="top">
- <div class="wrap nav">
-  <a class="brand" href="#home" aria-label="Africanseas home"><img src="assets/logo.png" alt="Africanseas globe logo" width="42" height="42"><span class="wm">AFRICANSEAS</span></a>
+<header>
+ <div class="nav glass" id="nav">
+  <a class="brand" href="#home" aria-label="Africanseas home"><img src="assets/logo.png" alt="Africanseas globe logo" width="40" height="40"><span>AFRICANSEAS</span></a>
   <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
   <nav class="links" id="links">
    <a href="#sea">Sea freight</a>
    <a href="#road">Road freight</a>
-   <a href="#services">Services</a>
-   <a href="#routes">Routes</a>
-   <a class="btn fill" href="#contact">Request a quote</a>
+   <a href="#fuel">Fuel</a>
+   <a href="#founder">Our founder</a>
+   <a class="btn gold" href="#contact">Request a quote</a>
   </nav>
  </div>
 </header>
 
 <main>
 <section class="hero" id="home">
+ <img class="poster" src="assets/hero.jpg" alt="">
+ <video id="herovid" autoplay muted loop playsinline preload="auto" poster="assets/hero.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video>
  <div class="wrap">
-  <div>
-   <h1>Sea and road freight, from anywhere <em>to anywhere.</em></h1>
-   <p class="lede">Africanseas Freight Forwarders handles imports and exports of containers, machinery and vehicles across oceans and borders. We take care of the bookings, the documents, the clearance and the haulage in between, so your cargo simply arrives.</p>
-   <div class="cta"><a class="btn fill" href="#contact">Request a quote</a><a class="btn" href="#sea">See how we move it</a></div>
-   <div class="ports" aria-label="Ports we ship to and from"><span>Qingdao</span><span>Jebel Ali</span><span>Callao</span><span>Montreal</span><span>Pointe-Noire</span><span>Karachi</span><span>Lusaka</span><span>Lubumbashi</span></div>
-  </div>
-  <div class="globe"><canvas id="globe" aria-label="A rotating globe showing shipping routes between ports around the world" role="img"></canvas></div>
+  <h1>Global freight, personally handled.</h1>
+  <p class="lede">Sea freight, cross-border trucking, customs clearance and licensed fuel supply, run from our Durban head office for clients around the world.</p>
+  <div class="cta"><a class="btn gold" href="#contact">Request a quote</a><a class="btn" href="#sea">See what we do</a></div>
+  <nav class="chips" aria-label="Our services">
+   <a class="glass" href="#sea"><b>Sea freight</b><small>Imports and exports</small></a>
+   <a class="glass" href="#road"><b>Road freight</b><small>Across borders</small></a>
+   <a class="glass" href="#fuel"><b>Fuel supply</b><small>Licensed wholesaler</small></a>
+   <a class="glass" href="#services"><b>Clearance</b><small>Customs and documents</small></a>
+  </nav>
  </div>
 </section>
 
 <section class="intro band">
  <div class="wrap">
-  <h2>A global forwarder with the whole journey in hand.</h2>
   <div>
-   <p>From our head office in Durban, we plan and run shipments between ports and cities around the world for traders, miners, equipment dealers and manufacturers. Your cargo does not have to pass through South Africa: we move it from wherever it is to wherever it needs to be.</p>
-   <p>One team books the vessel, arranges the trucks, prepares every document and clears the cargo. You deal with one person who knows your shipment from first quote to final delivery.</p>
+   <h2>A Durban company, moving cargo for the world.</h2>
+   <p class="lede" style="margin-top:26px">We plan and run shipments between ports and cities around the world for traders, miners, equipment dealers and manufacturers. Your cargo does not have to pass through South Africa: we move it from wherever it is to wherever it needs to be.</p>
+   <p class="lede">One team books the vessel, arranges the trucks, prepares the documents and clears the goods. You deal with people who know your shipment from the first quote to the final delivery.</p>
   </div>
+  <div class="pic"><img src="assets/port.webp" alt="Container cranes at a port at sunset" loading="lazy"><div class="glass"><b>Head office in Durban</b><small>Next to Africa's busiest container port</small></div></div>
  </div>
 </section>
 
 <!-- SEA -->
 <section class="scene sea" id="sea" aria-label="Sea freight">
- <div class="stage" aria-hidden="true">
-  <div class="sky"></div><div class="stars"></div><div class="sun"></div>
-  <div class="water"></div><div class="glint"></div>
-  <svg class="lay port" id="port" viewBox="0 0 1200 300">
-   <defs><linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a413b"/><stop offset="1" stop-color="#3a3431"/></linearGradient></defs>
-   <g fill="url(#far)">
-    <rect x="20" y="190" width="38" height="110"/><rect x="64" y="160" width="30" height="140"/><rect x="98" y="205" width="44" height="95"/><rect x="150" y="138" width="26" height="162"/><rect x="180" y="176" width="40" height="124"/><rect x="226" y="214" width="56" height="86"/>
-    <path d="M300 300 L300 256 Q380 230 470 256 L470 300Z"/>
-    <path d="M318 256 Q385 120 452 256" fill="none" stroke="#4a413b" stroke-width="6"/>
-    <rect x="490" y="196" width="34" height="104"/><rect x="530" y="226" width="48" height="74"/>
-   </g>
-   <g fill="#2b2826" stroke="#2b2826">
-    <g id="crane"><rect x="640" y="150" width="7" height="150"/><rect x="690" y="150" width="7" height="150"/><rect x="620" y="140" width="160" height="10"/><rect x="580" y="146" width="210" height="5"/><path d="M643 150 L693 110 L697 150" fill="none" stroke-width="4"/><rect x="650" y="152" width="40" height="16"/></g>
-    <use href="#crane" x="190"/><use href="#crane" x="380" y="10"/>
-   </g>
-   <g fill="#847266" opacity=".9"><rect x="652" y="270" width="26" height="12"/><rect x="842" y="262" width="26" height="12" fill="#9C8F86"/><rect x="1032" y="276" width="26" height="12" fill="#5d5049"/></g>
-  </svg>
-  <div class="wave w1" id="w1"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30 Q75 18 150 30 T300 30 T450 30 T600 30 T750 30 T900 30 T1050 30 T1200 30 V60 H0Z" fill="#3c3531"/></svg></div>
-  <div class="lay ship" id="ship"><svg viewBox="0 0 1000 300" id="shipsvg">
-   <defs>
-    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d2b2a"/><stop offset="1" stop-color="#121111"/></linearGradient>
-    <linearGradient id="sup" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4f0ec"/><stop offset="1" stop-color="#cfc3b9"/></linearGradient>
-    <clipPath id="hc"><path d="M62 188 L968 182 Q985 182 992 176 L978 214 Q962 262 918 276 L120 276 Q96 274 88 252 Z"/></clipPath>
-   </defs>
-   <rect x="845" y="70" width="3" height="114" fill="#3b3633"/><rect x="820" y="98" width="52" height="3" fill="#3b3633"/>
-   <g id="boxes"></g>
-   <g>
-    <rect x="102" y="62" width="128" height="128" fill="url(#sup)"/>
-    <rect x="86" y="78" width="160" height="12" fill="#e9e1d9"/>
-    <rect x="102" y="62" width="128" height="4" fill="#fff" opacity=".7"/>
-    <g fill="#2b2826"><rect x="92" y="80" width="148" height="7"/><rect x="112" y="104" width="108" height="5"/><rect x="112" y="124" width="108" height="5"/><rect x="112" y="144" width="108" height="5"/><rect x="112" y="164" width="108" height="5"/></g>
-    <rect x="198" y="62" width="32" height="128" fill="#000" opacity=".12"/>
-    <path d="M138 62 L142 22 L188 22 L194 62Z" fill="#847266"/><rect x="140" y="30" width="51" height="9" fill="#f4f0ec"/><path d="M142 22 L188 22 L188 17 L142 17Z" fill="#222"/>
-   </g>
-   <path d="M62 188 L968 182 Q985 182 992 176 L978 214 Q962 262 918 276 L120 276 Q96 274 88 252 Z" fill="url(#hull)"/>
-   <g clip-path="url(#hc)"><rect x="0" y="232" width="1000" height="14" fill="#847266"/><rect x="0" y="246" width="1000" height="40" fill="#5a3f36"/><rect x="0" y="182" width="1000" height="4" fill="#4a4542"/></g>
-   <text x="880" y="210" fill="#cfc3b9" font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="15" letter-spacing="3" text-anchor="end">AFRICANSEAS</text>
-  </svg></div>
-  <div class="wave w2" id="w2"><svg viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 40 Q75 22 150 40 T300 40 T450 40 T600 40 T750 40 T900 40 T1050 40 T1200 40 V90 H0Z" fill="#2c2826"/><path d="M0 40 Q75 22 150 40 T300 40 T450 40 T600 40 T750 40 T900 40 T1050 40 T1200 40" fill="none" stroke="#9a8478" stroke-opacity=".45" stroke-width="1.5"/></svg></div>
-  <div class="wave w3" id="w3"><svg viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 40 Q100 10 200 40 T400 40 T600 40 T800 40 T1000 40 T1200 40 V300 H0Z" fill="#1c1b1a"/><path d="M0 40 Q100 10 200 40 T400 40 T600 40 T800 40 T1000 40 T1200 40" fill="none" stroke="#847266" stroke-opacity=".55" stroke-width="1.5"/></svg></div>
-  <div class="route"><b>Port of loading</b><span class="ln"><i id="seadot"></i></span><b>Port of discharge</b></div>
+ <div class="stage">
+  <img src="assets/ship.jpg" alt="" aria-hidden="true">
+  <video id="shipvid" muted playsinline preload="auto" poster="assets/ship.jpg" aria-hidden="true"><source src="assets/ship.mp4" type="video/mp4"></video>
+  <div class="meter"><span>Sea freight</span><span class="ln"><i id="seabar"></i></span><span>Arrival</span></div>
  </div>
  <div class="cards">
-  <article class="card"><div>
+  <article class="card"><div class="glass">
    <p class="k">Sea freight</p>
-   <h3>Ocean freight, booked and handled worldwide.</h3>
-   <p>Full containers and shared loads on the major shipping lines, between ports in Asia, the Middle East, the Americas, Africa and beyond.</p>
-   <ul><li>20', 40' and 40' high cube containers</li><li>Flat racks and open tops for oversized cargo</li><li>Shared container space for smaller loads</li></ul>
+   <h3>Ocean freight on the major shipping lines.</h3>
+   <p>Full containers and shared loads, booked and managed between ports in Asia, the Middle East, the Americas, Africa and beyond.</p>
+   <ul><li>20', 40' and 40' high cube containers</li><li>Flat racks and open tops for oversized cargo</li><li>Shared space for smaller loads</li></ul>
   </div></article>
-  <article class="card"><div>
+  <article class="card"><div class="glass">
    <p class="k">Imports</p>
    <h3>Bringing your cargo home, cleared and delivered.</h3>
-   <p>We collect from your supplier, book the vessel, clear the goods through customs when they arrive and deliver them to your door, with duties and port costs handled along the way.</p>
+   <p>We collect from your supplier, book the vessel, clear the goods through customs on arrival and deliver to your door, with duties and port costs handled along the way.</p>
   </div></article>
-  <article class="card"><div>
-   <p class="k">Documents</p>
-   <h3>Every document, ready before the cut-off.</h3>
-   <p>Shipping instructions, bills of lading, VGM declarations, cargo dues and import and export customs entries are prepared and checked by us, so nothing holds your box at the terminal.</p>
-  </div></article>
-  <article class="card"><div>
+  <article class="card"><div class="glass">
    <p class="k">Machinery and vehicles</p>
    <h3>Heavy equipment, from the auction yard to the vessel.</h3>
-   <p>Excavators, loaders, trucks and motorcycles are collected, packed or lashed, and shipped. We coordinate the towing, the yard, the stuffing and the paperwork.</p>
+   <p>Excavators, loaders, trucks and motorcycles are collected, packed or lashed and shipped, with the towing, stuffing and paperwork arranged for you.</p>
   </div></article>
-  <article class="card"><div>
+  <article class="card"><div class="glass">
    <p class="k">Follow-through</p>
-   <h3>Watched all the way to the destination.</h3>
-   <p>We keep track of stack dates, vessel changes and free days at the port, and keep you informed, so surprises such as demurrage are caught early.</p>
+   <h3>Watched all the way into port.</h3>
+   <p>We track stack dates, vessel changes and free days at the port and keep you informed, so problems such as demurrage are caught early.</p>
   </div></article>
-  <div class="card end"></div>
  </div>
 </section>
 
 <!-- ROAD -->
 <section class="scene road" id="road" aria-label="Road freight">
- <div class="stage" aria-hidden="true">
-  <div class="sky"></div><div class="sun"></div>
-  <div class="hill h1" id="h1"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 60 Q100 20 200 50 Q300 76 400 40 Q500 14 600 60 Q700 20 800 50 Q900 76 1000 40 Q1100 14 1200 60 V100 H0Z" fill="#ddd3ca"/></svg></div>
-  <div class="hill h2" id="h2"><svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0 70 Q150 30 300 64 Q450 92 600 70 Q750 30 900 64 Q1050 92 1200 70 V120 H0Z" fill="#c4b6ab"/></svg></div>
-  <div class="hill h3" id="h3"><svg viewBox="0 0 1200 120" preserveAspectRatio="none">
-   <defs><g id="ac"><rect x="-2" y="-30" width="4" height="34" fill="#4a413b"/><path d="M-2 -18 L-14 -34 M2 -20 L12 -36" stroke="#4a413b" stroke-width="2.5"/><path d="M-40 -34 Q-30 -50 0 -50 Q34 -52 42 -36 Q20 -30 0 -32 Q-22 -30 -40 -34Z" fill="#4a413b"/></g></defs>
-   <path d="M0 64 Q150 44 300 60 Q450 74 600 64 Q750 44 900 60 Q1050 74 1200 64 V120 H0Z" fill="#9C8F86"/>
-   <use href="#ac" x="120" y="58"/><use href="#ac" x="330" y="62"/><use href="#ac" x="470" y="66"/><use href="#ac" x="720" y="58"/><use href="#ac" x="930" y="62"/><use href="#ac" x="1070" y="66"/>
-  </svg></div>
-  <div class="asphalt"></div><div class="dash" id="dash"></div>
-  <div class="lay signs" id="signs"></div>
-  <div class="lay truck" id="truck"><svg viewBox="0 0 1000 300">
-   <defs>
-    <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3634"/><stop offset="1" stop-color="#1e1d1c"/></linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfc3b9"/><stop offset="1" stop-color="#6f625a"/></linearGradient>
-    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#faf7f4"/><stop offset="1" stop-color="#e3d9cf"/></linearGradient>
-    <pattern id="rib" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" fill="url(#box)"/><rect x="0" width="2" height="10" fill="#d3c7bc"/></pattern>
-    <g id="wh"><circle r="27" fill="#1a1918"/><circle r="15" fill="#9C8F86"/><circle r="5" fill="#2b2826"/><g stroke="#2b2826" stroke-width="2.5"><line x1="-14" y1="0" x2="14" y2="0"/><line x1="0" y1="-14" x2="0" y2="14"/><line x1="-10" y1="-10" x2="10" y2="10"/><line x1="-10" y1="10" x2="10" y2="-10"/></g></g>
-   </defs>
-   <ellipse cx="500" cy="284" rx="470" ry="8" fill="#000" opacity=".25"/>
-   <rect x="40" y="218" width="740" height="14" fill="#2b2826"/>
-   <rect x="52" y="54" width="716" height="164" fill="url(#rib)"/>
-   <rect x="52" y="54" width="716" height="8" fill="#fff" opacity=".8"/>
-   <rect x="52" y="54" width="716" height="164" fill="none" stroke="#c9bcb0" stroke-width="3"/>
-   <rect x="52" y="54" width="18" height="164" fill="#d8ccc1"/><rect x="750" y="54" width="18" height="164" fill="#d8ccc1"/>
-   <rect x="250" y="102" width="320" height="66" fill="#f4f0ec"/>
-   <text x="410" y="140" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="34" letter-spacing="7" fill="#222">AFRICANSEAS</text>
-   <text x="410" y="160" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,&quot;SF Pro Display&quot;,&quot;SF Pro Text&quot;,Inter,&quot;Helvetica Neue&quot;,Arial,sans-serif" font-weight="500" font-size="10" letter-spacing="4" fill="#847266">FREIGHT FORWARDERS</text>
-   <path d="M800 232 L800 112 Q800 92 822 90 L900 88 Q920 88 930 104 L962 168 Q968 180 968 196 L968 248 L800 248Z" fill="url(#cab)"/>
-   <path d="M880 100 L912 102 Q920 104 924 112 L950 168 L880 168Z" fill="url(#glass)"/>
-   <rect x="818" y="104" width="50" height="58" fill="url(#glass)" opacity=".85"/>
-   <rect x="800" y="190" width="168" height="10" fill="#847266"/>
-   <rect x="952" y="214" width="26" height="30" fill="#2b2826"/><rect x="956" y="206" width="18" height="8" fill="#f4f0ec"/>
-   <rect x="786" y="64" width="9" height="130" fill="#4a4542"/><rect x="784" y="58" width="13" height="10" fill="#2b2826"/>
-   <path d="M800 112 Q800 92 822 90 L900 88" fill="none" stroke="#6f6760" stroke-width="3"/>
-   <rect x="700" y="232" width="110" height="10" fill="#2b2826"/>
-   <g class="wl"><use href="#wh" x="130" y="255"/><use href="#wh" x="190" y="255"/><use href="#wh" x="250" y="255"/><use href="#wh" x="700" y="255"/><use href="#wh" x="760" y="255"/><use href="#wh" x="910" y="255"/></g>
-  </svg></div>
-  <div class="route"><b>Collection</b><span class="ln"><i id="roaddot"></i></span><b>Delivery</b></div>
+ <div class="stage">
+  <img src="assets/truck.jpg" alt="" aria-hidden="true">
+  <video id="truckvid" muted playsinline preload="auto" poster="assets/truck.jpg" aria-hidden="true"><source src="assets/truck.mp4" type="video/mp4"></video>
+  <div class="meter"><span>Collection</span><span class="ln"><i id="roadbar"></i></span><span>Delivery</span></div>
  </div>
  <div class="cards">
-  <article class="card"><div>
+  <article class="card"><div class="glass">
    <p class="k">Road freight</p>
    <h3>Cross-border trucking into the heart of the region.</h3>
-   <p>Containers and break-bulk cargo by road across borders, including South Africa, Zimbabwe, Zambia and the Democratic Republic of Congo, with the border paperwork prepared ahead of the truck.</p>
+   <p>Containers and break-bulk cargo by road across borders, including South Africa, Zimbabwe, Zambia and the Democratic Republic of Congo, with border paperwork prepared ahead of the truck.</p>
   </div></article>
-  <article class="card"><div>
+  <article class="card"><div class="glass">
    <p class="k">Port haulage</p>
    <h3>Between the quay, the depot and your door.</h3>
-   <p>Merchant haulage of containers to and from the port terminals, depots and your premises, timed around stack dates and vessel arrivals.</p>
+   <p>Containers moved to and from port terminals, depots and your premises, timed around stack dates and vessel arrivals.</p>
   </div></article>
-  <article class="card"><div>
+  <article class="card"><div class="glass">
    <p class="k">Heavy cargo</p>
-   <h3>Machinery moved to the port on the right trailer.</h3>
-   <p>Equipment and vehicles are collected from yards and suppliers and delivered to the packing depot or the quay, ready to ship.</p>
+   <h3>Machinery on the right trailer.</h3>
+   <p>Equipment and vehicles collected from yards and suppliers and delivered to the packing depot or the quay, ready to ship.</p>
   </div></article>
-  <article class="card"><div>
-   <p class="k">One contact</p>
-   <h3>Sea and road, joined up by one team.</h3>
-   <p>When a shipment lands at a port and needs to go inland, or leaves the mines for the coast, the ocean and the road legs are planned together.</p>
+  <article class="card"><div class="glass">
+   <p class="k">One team</p>
+   <h3>Sea and road, planned together.</h3>
+   <p>When a shipment lands and needs to go inland, or leaves the mine for the coast, the ocean and road legs are arranged as one journey.</p>
   </div></article>
-  <div class="card end"></div>
+ </div>
+</section>
+
+<section class="fuel band" id="fuel">
+ <img src="assets/fuel.webp" alt="A white fuel tanker truck on a highway" loading="lazy">
+ <div class="wrap">
+  <div class="glass">
+   <h2>Licensed fuel supply, delivered in bulk.</h2>
+   <p class="lede">Africanseas holds a wholesale licence from the Controller of Petroleum Products, issued under the Petroleum Products Act of 1977. That allows us to buy diesel and other petroleum products in bulk and supply them directly to businesses.</p>
+   <div class="lic"><span>Wholesale licence W/2025/0285</span><span>Department of Mineral and Petroleum Resources</span></div>
+   <ul class="uses"><li>Transport and logistics fleets</li><li>Mines and quarries</li><li>Farms and agriculture</li><li>Construction and plant hire</li><li>Standby generators</li><li>Industrial sites and factories</li></ul>
+   <p class="note">Tell us your monthly volumes and delivery site, and we will quote for regular or once-off supply.</p>
+  </div>
  </div>
 </section>
 
 <section class="svc band" id="services">
+ <img src="assets/cranes.webp" alt="" loading="lazy">
  <div class="wrap">
-  <div class="head"><h2>What we do</h2><p>Freight forwarding and the work around it, handled by one team, wherever your cargo is.</p></div>
+  <div class="head"><h2>What we do</h2><p>Freight forwarding and the work around it, handled by one team wherever your cargo is.</p></div>
   <div class="grid">
-   <article><svg viewBox="0 0 48 48"><path d="M6 30h36l-5 9H11z"/><path d="M12 30V20h10v10M24 30V16h10v14"/><path d="M4 43c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2 4-2 8-2"/></svg><h3>Sea freight</h3><p>Container bookings from ports worldwide on the major lines, for full and shared loads, with flat racks and open tops for oversized cargo.</p></article>
-   <article><svg viewBox="0 0 48 48"><rect x="4" y="14" width="26" height="18"/><path d="M30 20h8l6 7v5H30z"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/></svg><h3>Road freight</h3><p>Cross-border trucking, including to Zimbabwe, Zambia and the DRC, plus container haulage to and from the port.</p></article>
-   <article><svg viewBox="0 0 48 48"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 28h14M18 34h8"/></svg><h3>Imports and clearance</h3><p>Cargo brought in from suppliers anywhere in the world: booked at origin, cleared through customs on arrival, duties handled and delivered to your door.</p></article>
-   <article><svg viewBox="0 0 48 48"><path d="M6 36h22v-8H14l-4 8"/><path d="M28 28l8-14 6 4-4 8"/><circle cx="11" cy="40" r="3"/><circle cx="23" cy="40" r="3"/></svg><h3>Machinery and vehicle exports</h3><p>Earthmoving equipment, trucks and motorcycles collected from auctions and suppliers, then lashed, packed and shipped.</p></article>
-   <article><svg viewBox="0 0 48 48"><path d="M6 40h36M10 40V18l14-10 14 10v22"/><path d="M18 40V28h12v12"/></svg><h3>Warehousing and packing</h3><p>Coordinated container stuffing, lashing and short-term storage through trusted depots near the port.</p></article>
-   <article><svg viewBox="0 0 48 48"><path d="M24 6c6 9 12 15 12 22a12 12 0 0 1-24 0c0-7 6-13 12-22z"/><path d="M19 30a5 5 0 0 0 5 5"/></svg><h3>Fuel supply</h3><p>Africanseas holds a petroleum wholesale licence, supplying diesel to transport and industrial customers.</p></article>
+   <article class="glass"><svg viewBox="0 0 48 48"><path d="M6 30h36l-5 9H11z"/><path d="M12 30V20h10v10M24 30V16h10v14"/><path d="M4 43c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2 4-2 8-2"/></svg><h3>Sea freight</h3><p>Container bookings from ports worldwide on the major lines, for full and shared loads, with flat racks and open tops for oversized cargo.</p></article>
+   <article class="glass"><svg viewBox="0 0 48 48"><rect x="4" y="14" width="26" height="18" rx="1"/><path d="M30 20h8l6 7v5H30z"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/></svg><h3>Road freight</h3><p>Cross-border trucking, including to Zimbabwe, Zambia and the DRC, plus container haulage to and from the port.</p></article>
+   <article class="glass"><svg viewBox="0 0 48 48"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 28h14M18 34h8"/></svg><h3>Imports and clearance</h3><p>Cargo brought in from suppliers anywhere in the world, booked at origin, cleared through customs on arrival and delivered.</p></article>
+   <article class="glass"><svg viewBox="0 0 48 48"><path d="M6 36h22v-8H14l-4 8"/><path d="M28 28l8-14 6 4-4 8"/><circle cx="11" cy="40" r="3"/><circle cx="23" cy="40" r="3"/></svg><h3>Machinery and vehicle exports</h3><p>Earthmoving equipment, trucks and motorcycles collected from auctions and suppliers, then lashed, packed and shipped.</p></article>
+   <article class="glass"><svg viewBox="0 0 48 48"><path d="M24 6c6 9 12 15 12 22a12 12 0 0 1-24 0c0-7 6-13 12-22z"/><path d="M19 30a5 5 0 0 0 5 5"/></svg><h3>Fuel supply</h3><p>Diesel and other petroleum products supplied in bulk under our wholesale licence, for fleets, mines, farms and industry.</p></article>
+   <article class="glass"><svg viewBox="0 0 48 48"><path d="M6 40h36M10 40V18l14-10 14 10v22"/><path d="M18 40V28h12v12"/></svg><h3>Packing and storage</h3><p>Container stuffing, lashing and short-term storage arranged through trusted depots near the port.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="founder band" id="founder">
+ <div class="wrap">
+  <div class="portrait"><img src="assets/founder.webp" alt="Kacey Moses, founder and director of Africanseas Freight Forwarders" loading="lazy"></div>
+  <div>
+   <h2>Meet our founder</h2>
+   <p class="role">Kacey Moses, Founder and Director</p>
+   <p class="t">Kacey Moses started Africanseas and still leads it today. She brings many years of hands-on experience in shipping and logistics, and has moved everything from containers of minerals to heavy machinery and motorcycles for clients across Africa, Asia, the Middle East and the Americas.</p>
+   <p class="t">Her way of working is simple. Clients deal with her directly, every shipment is planned in detail and followed closely, and nobody is left wondering where their cargo is. It is why so many of our clients have stayed with us for years.</p>
+   <div class="sig"><span>Sea and road freight</span><span>Customs and clearance</span><span>Licensed fuel wholesaler</span></div>
   </div>
  </div>
 </section>
 
 <section class="routes band" id="routes">
  <div class="wrap">
-  <div class="head"><h2>Around the world</h2><p>Ports and inland cities we have moved cargo to and from. If your origin or destination is not listed, ask us: if a ship or a truck can reach it, we can route it.</p></div>
+  <div class="head"><h2>Around the world</h2><p>Ports and inland cities we have moved cargo to and from. If yours is not listed, ask us: if a ship or a truck can reach it, we can route it.</p></div>
   <div class="regions">
-   <div><h3>Asia</h3><ul><li>Qingdao</li><li>Tianjin</li><li>Shanghai</li><li>Kaohsiung</li><li>Ho Chi Minh City</li></ul></div>
-   <div><h3>Middle East and India</h3><ul><li>Jebel Ali</li><li>Jeddah</li><li>Umm Qasr</li><li>Mundra</li><li>Karachi</li></ul></div>
-   <div><h3>Americas</h3><ul><li>Montreal</li><li>Callao</li></ul></div>
-   <div><h3>Africa</h3><ul><li>Pointe-Noire</li><li>Dakar</li><li>Beira</li><li>Lusaka <span>by road</span></li><li>Lubumbashi <span>by road</span></li></ul></div>
+   <div class="glass"><h3>Asia</h3><ul><li>Qingdao</li><li>Tianjin</li><li>Shanghai</li><li>Kaohsiung</li><li>Ho Chi Minh City</li></ul></div>
+   <div class="glass"><h3>Middle East and India</h3><ul><li>Jebel Ali</li><li>Jeddah</li><li>Umm Qasr</li><li>Mundra</li><li>Karachi</li></ul></div>
+   <div class="glass"><h3>Americas</h3><ul><li>Montreal</li><li>Callao</li></ul></div>
+   <div class="glass"><h3>Africa</h3><ul><li>Pointe-Noire</li><li>Dakar</li><li>Beira</li><li>Lusaka <span>by road</span></li><li>Lubumbashi <span>by road</span></li></ul></div>
   </div>
  </div>
 </section>
@@ -415,46 +371,48 @@ footer .brand img{width:36px;height:36px}
  <div class="wrap">
   <div class="head"><h2>How a shipment runs</h2><p>A clear path from your first message to delivery.</p></div>
   <ol class="steps">
-   <li><h3>Tell us what is moving</h3><p>Cargo, size, weight, origin and destination. Photos help for machinery.</p></li>
-   <li><h3>Receive a clear quote</h3><p>Freight, port costs and haulage itemised, with carrier surcharges shown as they are.</p></li>
-   <li><h3>We book and prepare</h3><p>Space on the vessel or truck, the documents and the customs entries, done ahead of the cut-off.</p></li>
-   <li><h3>Shipped and delivered</h3><p>We track the cargo, keep you updated and release the documents on arrival.</p></li>
+   <li class="glass"><h3>Tell us what is moving</h3><p>Cargo, size, weight, origin and destination. Photos help for machinery.</p></li>
+   <li class="glass"><h3>Receive a clear quote</h3><p>Freight, port costs and haulage itemised, with carrier surcharges shown as they are.</p></li>
+   <li class="glass"><h3>We book and prepare</h3><p>Space on the vessel or truck, the documents and the customs entries, done before the cut-off.</p></li>
+   <li class="glass"><h3>Shipped and delivered</h3><p>We track the cargo, keep you updated and release the documents on arrival.</p></li>
   </ol>
  </div>
 </section>
 
-<section class="cred band">
+<section class="cred">
  <div class="wrap">
-  <h2>A registered South African company, working worldwide.</h2>
+  <h2>Registered, licensed and established.</h2>
   <dl><dt>Company registration</dt><dd>2017/430215/07</dd></dl>
   <dl><dt>VAT number</dt><dd>4100257734</dd></dl>
+  <dl><dt>Petroleum wholesale licence</dt><dd>W/2025/0285</dd></dl>
   <dl><dt>Trading in freight</dt><dd>Since 2009</dd></dl>
  </div>
 </section>
 
 <section class="contact band" id="contact">
+ <img src="assets/port.webp" alt="" loading="lazy">
  <div class="wrap">
   <div>
    <h2>Let us move it for you.</h2>
-   <p class="lede">Send us the details of your cargo and we will come back to you with a route and a quote.</p>
+   <p class="lede">Send us the details of your cargo or fuel order and we will come back to you with a route and a quote.</p>
    <div class="info">
-    <div><small>Email</small><a href="mailto:kacey@africanseasfreight.co.za">kacey@africanseasfreight.co.za</a></div>
-    <div><small>Office</small><a href="tel:+27314671210">+27 31 467 1210</a></div>
-    <div><small>Mobile</small><a href="tel:+27614205467">+27 61 420 5467</a></div>
-    <div><small>Head office</small><span>519 Marine Drive, Bluff, Durban 4052, South Africa</span></div>
+    <div class="glass"><small>Email</small><a href="mailto:kacey@africanseasfreight.co.za">kacey@africanseasfreight.co.za</a></div>
+    <div class="glass"><small>Office</small><a href="tel:+27314671210">+27 31 467 1210</a></div>
+    <div class="glass"><small>Mobile</small><a href="tel:+27614205467">+27 61 420 5467</a></div>
+    <div class="glass"><small>Head office</small><span>519 Marine Drive, Bluff, Durban 4052, South Africa</span></div>
    </div>
   </div>
-  <form id="quote" novalidate>
+  <form id="quote" class="glass" novalidate>
    <h3>Request a quote</h3>
    <label>Your name<input id="f-name" name="name" autocomplete="name" required></label>
    <label>Company<input id="f-company" name="company" autocomplete="organization"></label>
    <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
    <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
-   <label class="full">Service<select id="f-service" name="service"><option>Sea freight</option><option>Road freight</option><option>Sea and road</option><option>Machinery or vehicle export</option><option>Import and clearance</option><option>Export</option><option>Something else</option></select></label>
+   <label class="full">Service<select id="f-service" name="service"><option>Sea freight</option><option>Road freight</option><option>Sea and road</option><option>Import and clearance</option><option>Export</option><option>Machinery or vehicle export</option><option>Fuel supply</option><option>Something else</option></select></label>
    <label>From<input id="f-from" name="from" placeholder="Origin"></label>
    <label>To<input id="f-to" name="to" placeholder="Destination"></label>
-   <label class="full">Cargo details<textarea id="f-msg" name="msg" placeholder="What is it, how many, size and weight, and when it is ready"></textarea></label>
-   <button class="btn fill" type="submit">Send request</button>
+   <label class="full">Details<textarea id="f-msg" name="msg" placeholder="What is it, how many, size and weight, and when it is ready. For fuel: litres and delivery site."></textarea></label>
+   <button class="btn gold" type="submit">Send request</button>
    <p id="sent" role="status"></p>
   </form>
  </div>
@@ -463,9 +421,9 @@ footer .brand img{width:36px;height:36px}
 
 <footer>
  <div class="wrap">
-  <a class="brand" href="#home"><img src="assets/logo.png" alt="" width="36" height="36"><span class="wm">AFRICANSEAS</span></a>
-  <span>Africanseas Freight Forwarders (Pty) Ltd · Reg. 2017/430215/07 · VAT 4100257734</span>
-  <span>© <span id="yr">2026</span> · www.africanseasfreight.co.za</span>
+  <a class="brand" href="#home"><img src="assets/logo.png" alt="" width="34" height="34"><span>AFRICANSEAS</span></a>
+  <span>Africanseas Freight Forwarders (Pty) Ltd. Reg. 2017/430215/07. VAT 4100257734.</span>
+  <span>© <span id="yr">2026</span> africanseasfreight.co.za</span>
  </div>
 </footer>
 
@@ -476,122 +434,50 @@ const $=id=>document.getElementById(id);
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 $('yr').textContent=new Date().getFullYear();
 
-/* header + menu */
-const hdr=$('top'),menu=$('menu'),links=$('links');
-const onHdr=()=>hdr.classList.toggle('solid',scrollY>40||links.classList.contains('open'));
-menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu';onHdr()});
-links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');menu.setAttribute('aria-expanded',false);menu.textContent='Menu';onHdr()}});
-addEventListener('scroll',onHdr,{passive:true});onHdr();
+const menu=$('menu'),links=$('links');
+const close=()=>{links.classList.remove('open');menu.setAttribute('aria-expanded',false);menu.textContent='Menu'};
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'});
+links.addEventListener('click',e=>{if(e.target.closest('a'))close()});
 
-/* containers on ship */
-const cols=['#847266','#9C8F86','#efe8e1','#5d5049','#b5a89e','#3d3734','#cfc3b9','#6f625a'];
-let bx='';let k=0;
-for(let x=262;x<930;x+=44){const tiers=x>880?3:4;for(let t=0;t<tiers;t++){const c=cols[(k*5+t*3+(x%7))%cols.length];k++;const y=188-22*(t+1);bx+=`<rect x="${x}" y="${y}" width="42" height="21" fill="${c}"/><rect x="${x}" y="${y}" width="42" height="2" fill="#fff" opacity=".22"/><rect x="${x+38}" y="${y}" width="4" height="21" fill="#000" opacity=".15"/>`}}
-$('boxes').innerHTML=bx;
+if(RM){const h=$('herovid');h.removeAttribute('autoplay');h.pause()}
 
-/* road signs */
-const signs=[['Durban','N3 north'],['Johannesburg','Gauteng'],['Beitbridge','Border post'],['Lusaka','Zambia'],['Kasumbalesa','Border post'],['Lubumbashi','DR Congo']];
-$('signs').innerHTML=signs.map((s,i)=>`<div class="sign" style="left:${30+i*70}vw"><b>${s[0]}<small>${s[1]}</small></b><i></i></div>`).join('');
-
-/* scroll scenes */
-const prog=el=>{const r=el.getBoundingClientRect(),h=r.height-innerHeight;return clamp(-r.top/h,0,1)};
-const sea=$('sea'),road=$('road');
-const ship=$('ship'),port=$('port'),w1=$('w1'),w2=$('w2'),w3=$('w3'),seadot=$('seadot');
-const truck=$('truck'),h1=$('h1'),h2=$('h2'),h3=$('h3'),dash=$('dash'),sg=$('signs'),roaddot=$('roaddot');
-const wheels=[...truck.querySelectorAll('.wl use')];
-const vis={sea:false,road:false};
-const io=new IntersectionObserver(es=>{for(const e of es)vis[e.target.id]=e.isIntersecting},{rootMargin:'100px'});
-io.observe(sea);io.observe(road);
-let sp=0,rp=0;
-const W=()=>innerWidth;
-function frame(t){
- const s=t/1000;
- if(vis.sea){
-  const p=RM?.45:prog(sea);sp+=(p-sp)*.12;
-  const vw=W(),sw=ship.offsetWidth;
-  const x=-sw*.25+sp*(vw+sw*.35);
-  const bob=RM?0:Math.sin(s*1.3)*3,roll=RM?0:Math.sin(s*.9)*.5;
-  ship.style.transform=`translate3d(${x}px,${bob}px,0) rotate(${roll}deg)`;
-  port.style.transform=`translate3d(${-sp*port.offsetWidth*1.2}px,0,0)`;
-  const off=(m,sc)=>`translate3d(${-((sp*vw*m+(RM?0:s*sc))%(vw))}px,0,0)`;
-  w1.style.transform=off(.3,8);w2.style.transform=off(.7,22);w3.style.transform=off(1.3,40);
-  seadot.style.left=`calc(${sp*100}% - 4px)`;
- }
- if(vis.road){
-  const p=RM?.45:prog(road);rp+=(p-rp)*.12;
-  const vw=W(),tw=truck.offsetWidth;
-  const x=-tw*.3+rp*(vw+tw*.4);
-  const jig=RM?0:Math.sin(s*18)*.8;
-  truck.style.transform=`translate3d(${x}px,${jig}px,0)`;
-  const d=rp*vw*6;
-  const off=m=>`translate3d(${-((d*m)%vw)}px,0,0)`;
-  h1.style.transform=off(.04);h2.style.transform=off(.1);h3.style.transform=off(.22);
-  dash.style.backgroundPosition=`${-d*.9}px 0`;
-  sg.style.transform=`translate3d(${-rp*vw*3.6}px,0,0)`;
-  const a=(d*.9)/27*57.3;
-  wheels.forEach(w=>w.setAttribute('transform',`rotate(${a%360} ${w.getAttribute('x')} ${w.getAttribute('y')})`));
-  roaddot.style.left=`calc(${rp*100}% - 4px)`;
- }
- requestAnimationFrame(frame);
+/* scroll-scrubbed video scenes */
+const scenes=[
+ {el:$('sea'),v:$('shipvid'),bar:$('seabar'),pos:()=>'62% 50%',p:0,t:0},
+ {el:$('road'),v:$('truckvid'),bar:$('roadbar'),pos:(t,d,v)=>{
+   const box=v.clientWidth,ih=v.clientHeight,iw=ih*16/9;if(iw<=box)return '50% 50%';
+   const f=clamp(.32+.68*(t/3.2),0,1),x=clamp((f*iw-box/2)/(iw-box),0,1);return (x*100).toFixed(1)+'% 50%'},p:0,t:0}
+];
+for(const s of scenes){
+ s.v.addEventListener('loadeddata',()=>{s.v.style.opacity=1},{once:true});
+ s.v.load();
+ const kick=()=>{const pr=s.v.play();if(pr)pr.then(()=>s.v.pause()).catch(()=>{})};
+ s.v.addEventListener('loadedmetadata',kick,{once:true});
 }
-requestAnimationFrame(frame);
-
-/* globe */
-const cv=$('globe'),cx=cv.getContext('2d');
-const D=[-68.7,-53.6,-74.1,-51.4,-70.6,-51.4,-60,-51.4,-72.3,-49.2,-69,-49.2,69,-49.2,-73.9,-47,-70.7,-47,-67.5,-47,-74.5,-44.8,-71.4,-44.8,-68.3,-44.8,167.6,-44.8,170.7,-44.8,-72,-42.6,-69,-42.6,-66,-42.6,147,-42.6,-73.4,-40.4,-70.6,-40.4,-67.7,-40.4,-64.8,-40.4,-71.2,-38.2,-68.4,-38.2,-65.6,-38.2,-62.8,-38.2,-60,-38.2,143.7,-38.2,146.5,-38.2,177.2,-38.2,-70.9,-36,-68.2,-36,-65.5,-36,-62.7,-36,-60,-36,141.8,-36,144.5,-36,147.3,-36,150,-36,174.5,-36,-71.5,-33.8,-68.8,-33.8,-66.2,-33.8,-63.5,-33.8,-60.9,-33.8,-58.2,-33.8,-55.6,-33.8,18.5,-33.8,21.2,-33.8,23.8,-33.8,116.5,-33.8,119.1,-33.8,121.8,-33.8,140.3,-33.8,142.9,-33.8,145.6,-33.8,148.2,-33.8,150.9,-33.8,-71.2,-31.6,-68.6,-31.6,-66,-31.6,-63.5,-31.6,-60.9,-31.6,-58.3,-31.6,-55.7,-31.6,-53.1,-31.6,19.4,-31.6,22,-31.6,24.6,-31.6,27.2,-31.6,117.8,-31.6,120.4,-31.6,123,-31.6,125.6,-31.6,128.2,-31.6,133.4,-31.6,136,-31.6,138.6,-31.6,141.2,-31.6,143.7,-31.6,146.3,-31.6,148.9,-31.6,151.5,-31.6,-69.2,-29.4,-66.7,-29.4,-64.2,-29.4,-61.7,-29.4,-59.2,-29.4,-56.6,-29.4,-54.1,-29.4,-51.6,-29.4,18.9,-29.4,21.4,-29.4,23.9,-29.4,26.4,-29.4,29,-29.4,117.1,-29.4,119.6,-29.4,122.1,-29.4,124.6,-29.4,127.1,-29.4,129.7,-29.4,132.2,-29.4,134.7,-29.4,137.2,-29.4,139.7,-29.4,142.2,-29.4,144.8,-29.4,147.3,-29.4,149.8,-29.4,152.3,-29.4,-69,-27.2,-66.6,-27.2,-64.1,-27.2,-61.6,-27.2,-59.2,-27.2,-56.7,-27.2,-54.2,-27.2,-51.8,-27.2,-49.3,-27.2,17.3,-27.2,19.7,-27.2,22.2,-27.2,24.7,-27.2,27.1,-27.2,29.6,-27.2,32.1,-27.2,115.9,-27.2,118.4,-27.2,120.8,-27.2,123.3,-27.2,125.8,-27.2,128.2,-27.2,130.7,-27.2,133.2,-27.2,135.6,-27.2,138.1,-27.2,140.5,-27.2,143,-27.2,145.5,-27.2,147.9,-27.2,150.4,-27.2,152.9,-27.2,-70.5,-25,-68.1,-25,-65.7,-25,-63.2,-25,-60.8,-25,-58.4,-25,-55.9,-25,-53.5,-25,-51.1,-25,-48.6,-25,17,-25,19.5,-25,21.9,-25,24.3,-25,26.8,-25,29.2,-25,31.6,-25,46.2,-25,114.3,-25,116.8,-25,119.2,-25,121.6,-25,124.1,-25,126.5,-25,128.9,-25,131.4,-25,133.8,-25,136.2,-25,138.6,-25,141.1,-25,143.5,-25,145.9,-25,148.4,-25,150.8,-25,-67.9,-22.8,-65.6,-22.8,-63.2,-22.8,-60.8,-22.8,-58.4,-22.8,-56,-22.8,-53.6,-22.8,-51.3,-22.8,-48.9,-22.8,-46.5,-22.8,-44.1,-22.8,15.5,-22.8,17.9,-22.8,20.3,-22.8,22.6,-22.8,25,-22.8,27.4,-22.8,29.8,-22.8,32.2,-22.8,34.6,-22.8,44.1,-22.8,46.5,-22.8,115.6,-22.8,118,-22.8,120.4,-22.8,122.8,-22.8,125.2,-22.8,127.5,-22.8,129.9,-22.8,132.3,-22.8,134.7,-22.8,137.1,-22.8,139.5,-22.8,141.9,-22.8,144.2,-22.8,146.6,-22.8,149,-22.8,-69.4,-20.6,-67.1,-20.6,-64.7,-20.6,-62.4,-20.6,-60,-20.6,-57.6,-20.6,-55.3,-20.6,-52.9,-20.6,-50.6,-20.6,-48.2,-20.6,-45.9,-20.6,-43.5,-20.6,-41.2,-20.6,15.3,-20.6,17.6,-20.6,20,-20.6,22.4,-20.6,24.7,-20.6,27.1,-20.6,29.4,-20.6,31.8,-20.6,34.1,-20.6,45.9,-20.6,48.2,-20.6,118.8,-20.6,121.2,-20.6,123.5,-20.6,125.9,-20.6,128.2,-20.6,130.6,-20.6,132.9,-20.6,135.3,-20.6,137.6,-20.6,140,-20.6,142.4,-20.6,144.7,-20.6,147.1,-20.6,-68.5,-18.4,-66.2,-18.4,-63.9,-18.4,-61.5,-18.4,-59.2,-18.4,-56.9,-18.4,-54.6,-18.4,-52.3,-18.4,-49.9,-18.4,-47.6,-18.4,-45.3,-18.4,-43,-18.4,-40.6,-18.4,12.8,-18.4,15.1,-18.4,17.4,-18.4,19.7,-18.4,22.1,-18.4,24.4,-18.4,26.7,-18.4,29,-18.4,31.4,-18.4,33.7,-18.4,36,-18.4,45.3,-18.4,47.6,-18.4,124.3,-18.4,126.6,-18.4,128.9,-18.4,131.2,-18.4,133.5,-18.4,135.9,-18.4,138.2,-18.4,140.5,-18.4,142.8,-18.4,145.2,-18.4,-177.7,-16.2,-175.4,-16.2,-173.1,-16.2,-170.8,-16.2,-168.5,-16.2,-166.2,-16.2,-163.9,-16.2,-161.7,-16.2,-159.4,-16.2,-157.1,-16.2,-154.8,-16.2,-152.5,-16.2,-150.2,-16.2,-147.9,-16.2,-145.6,-16.2,-143.3,-16.2,-141,-16.2,-138.7,-16.2,-136.4,-16.2,-134.1,-16.2,-131.8,-16.2,-129.6,-16.2,-127.3,-16.2,-125,-16.2,-122.7,-16.2,-120.4,-16.2,-118.1,-16.2,-115.8,-16.2,-113.5,-16.2,-111.2,-16.2,-108.9,-16.2,-106.6,-16.2,-104.3,-16.2,-102,-16.2,-99.7,-16.2,-97.5,-16.2,-95.2,-16.2,-92.9,-16.2,-90.6,-16.2,-88.3,-16.2,-86,-16.2,-83.7,-16.2,-81.4,-16.2,-79.1,-16.2,-76.8,-16.2,-74.5,-16.2,-72.2,-16.2,-69.9,-16.2,-67.6,-16.2,-65.4,-16.2,-63.1,-16.2,-60.8,-16.2,-58.5,-16.2,-56.2,-16.2,-53.9,-16.2,-51.6,-16.2,-49.3,-16.2,-47,-16.2,-44.7,-16.2,-42.4,-16.2,-40.1,-16.2,-37.8,-16.2,-35.5,-16.2,-33.2,-16.2,-31,-16.2,-28.7,-16.2,12.6,-16.2,14.9,-16.2,17.2,-16.2,19.5,-16.2,21.8,-16.2,24.1,-16.2,26.4,-16.2,28.7,-16.2,31,-16.2,33.2,-16.2,35.5,-16.2,37.8,-16.2,44.7,-16.2,47,-16.2,49.3,-16.2,125,-16.2,127.3,-16.2,129.6,-16.2,131.8,-16.2,134.1,-16.2,136.4,-16.2,143.3,-16.2,-75.8,-14,-73.6,-14,-71.3,-14,-69.1,-14,-66.8,-14,-64.5,-14,-62.3,-14,-60,-14,-57.7,-14,-55.5,-14,-53.2,-14,-50.9,-14,-48.7,-14,-46.4,-14,-44.2,-14,-41.9,-14,-39.6,-14,12.5,-14,14.7,-14,17,-14,19.2,-14,21.5,-14,23.8,-14,26,-14,28.3,-14,30.6,-14,32.8,-14,35.1,-14,37.4,-14,39.6,-14,48.7,-14,130.2,-14,132.5,-14,134.7,-14,-76.5,-11.8,-74.2,-11.8,-72,-11.8,-69.7,-11.8,-67.5,-11.8,-65.2,-11.8,-63,-11.8,-60.7,-11.8,-58.5,-11.8,-56.2,-11.8,-54,-11.8,-51.7,-11.8,-49.5,-11.8,-47.2,-11.8,-45,-11.8,-42.7,-11.8,-40.5,-11.8,-38.2,-11.8,15.8,-11.8,18,-11.8,20.3,-11.8,22.5,-11.8,24.8,-11.8,27,-11.8,29.3,-11.8,31.5,-11.8,33.8,-11.8,36,-11.8,38.3,-11.8,132.8,-11.8,-77.1,-9.6,-74.9,-9.6,-72.7,-9.6,-70.4,-9.6,-68.2,-9.6,-66,-9.6,-63.7,-9.6,-61.5,-9.6,-59.3,-9.6,-57,-9.6,-54.8,-9.6,-52.5,-9.6,-50.3,-9.6,-48.1,-9.6,-45.8,-9.6,-43.6,-9.6,-41.4,-9.6,-39.1,-9.6,-36.9,-9.6,14.5,-9.6,16.8,-9.6,19,-9.6,21.2,-9.6,23.5,-9.6,25.7,-9.6,28,-9.6,30.2,-9.6,32.4,-9.6,34.7,-9.6,36.9,-9.6,39.1,-9.6,119.6,-9.6,124.1,-9.6,148.7,-9.6,159.9,-9.6,-77.8,-7.4,-75.6,-7.4,-73.3,-7.4,-71.1,-7.4,-68.9,-7.4,-66.7,-7.4,-64.4,-7.4,-62.2,-7.4,-60,-7.4,-57.8,-7.4,-55.6,-7.4,-53.3,-7.4,-51.1,-7.4,-48.9,-7.4,-46.7,-7.4,-44.4,-7.4,-42.2,-7.4,-40,-7.4,-37.8,-7.4,-35.6,-7.4,13.3,-7.4,15.6,-7.4,17.8,-7.4,20,-7.4,22.2,-7.4,24.4,-7.4,26.7,-7.4,28.9,-7.4,31.1,-7.4,33.3,-7.4,35.6,-7.4,37.8,-7.4,106.7,-7.4,108.9,-7.4,111.1,-7.4,140,-7.4,142.2,-7.4,144.4,-7.4,146.7,-7.4,-80.6,-5.2,-78.4,-5.2,-76.2,-5.2,-74,-5.2,-71.8,-5.2,-69.6,-5.2,-67.4,-5.2,-65.2,-5.2,-62.9,-5.2,-60.7,-5.2,-58.5,-5.2,-56.3,-5.2,-54.1,-5.2,-51.9,-5.2,-49.7,-5.2,-47.5,-5.2,-45.3,-5.2,-43.1,-5.2,-40.9,-5.2,-38.7,-5.2,-36.4,-5.2,12.1,-5.2,14.4,-5.2,16.6,-5.2,18.8,-5.2,21,-5.2,23.2,-5.2,25.4,-5.2,27.6,-5.2,29.8,-5.2,32,-5.2,34.2,-5.2,36.4,-5.2,38.7,-5.2,104.9,-5.2,120.4,-5.2,122.6,-5.2,138,-5.2,140.2,-5.2,142.5,-5.2,144.7,-5.2,151.3,-5.2,-78.4,-3,-76.2,-3,-74,-3,-71.8,-3,-69.6,-3,-67.4,-3,-65.2,-3,-62.9,-3,-60.7,-3,-58.5,-3,-56.3,-3,-54.1,-3,-51.9,-3,-49.7,-3,-47.5,-3,-45.3,-3,-43.1,-3,-40.9,-3,12.1,-3,14.4,-3,16.6,-3,18.8,-3,21,-3,23.2,-3,25.4,-3,27.6,-3,29.8,-3,32,-3,34.2,-3,36.4,-3,38.7,-3,102.7,-3,104.9,-3,111.5,-3,113.7,-3,116,-3,129.2,-3,133.6,-3,135.8,-3,138,-3,140.2,-3,-79,-0.8,-76.8,-0.8,-74.6,-0.8,-72.4,-0.8,-70.2,-0.8,-68,-0.8,-65.9,-0.8,-63.7,-0.8,-61.5,-0.8,-59.3,-0.8,-57.1,-0.8,-54.9,-0.8,-52.7,-0.8,-50.5,-0.8,11,-0.8,13.2,-0.8,15.4,-0.8,17.6,-0.8,19.8,-0.8,22,-0.8,24.1,-0.8,26.3,-0.8,28.5,-0.8,30.7,-0.8,32.9,-0.8,35.1,-0.8,37.3,-0.8,39.5,-0.8,41.7,-0.8,101,-0.8,103.2,-0.8,109.8,-0.8,112,-0.8,114.1,-0.8,116.3,-0.8,122.9,-0.8,131.7,-0.8,133.9,-0.8,-76.8,1.4,-74.6,1.4,-72.4,1.4,-70.2,1.4,-68,1.4,-65.9,1.4,-63.7,1.4,-61.5,1.4,-59.3,1.4,-57.1,1.4,-54.9,1.4,-52.7,1.4,-50.5,1.4,11,1.4,13.2,1.4,15.4,1.4,17.6,1.4,19.8,1.4,22,1.4,24.1,1.4,26.3,1.4,28.5,1.4,30.7,1.4,32.9,1.4,35.1,1.4,37.3,1.4,39.5,1.4,41.7,1.4,43.9,1.4,101,1.4,109.8,1.4,112,1.4,114.1,1.4,116.3,1.4,125.1,1.4,-76.2,3.6,-74,3.6,-71.8,3.6,-69.6,3.6,-67.4,3.6,-65.2,3.6,-62.9,3.6,-60.7,3.6,-58.5,3.6,-56.3,3.6,-54.1,3.6,-51.9,3.6,9.9,3.6,12.1,3.6,14.4,3.6,16.6,3.6,18.8,3.6,21,3.6,23.2,3.6,25.4,3.6,27.6,3.6,29.8,3.6,32,3.6,34.2,3.6,36.4,3.6,38.7,3.6,40.9,3.6,43.1,3.6,45.3,3.6,98.3,3.6,102.7,3.6,113.7,3.6,116,3.6,-76.2,5.8,-74,5.8,-71.8,5.8,-69.6,5.8,-67.4,5.8,-65.2,5.8,-62.9,5.8,-60.7,5.8,-58.5,5.8,-56.3,5.8,-9.9,5.8,-7.7,5.8,-5.5,5.8,-3.3,5.8,-1.1,5.8,5.5,5.8,7.7,5.8,9.9,5.8,12.1,5.8,14.4,5.8,16.6,5.8,18.8,5.8,21,5.8,23.2,5.8,25.4,5.8,27.6,5.8,29.8,5.8,32,5.8,34.2,5.8,36.4,5.8,38.7,5.8,40.9,5.8,43.1,5.8,45.3,5.8,47.5,5.8,100.5,5.8,116,5.8,-77.8,8,-75.6,8,-73.3,8,-71.1,8,-68.9,8,-66.7,8,-64.4,8,-62.2,8,-60,8,-11.1,8,-8.9,8,-6.7,8,-4.4,8,-2.2,8,0,8,2.2,8,4.4,8,6.7,8,8.9,8,11.1,8,13.3,8,15.6,8,17.8,8,20,8,22.2,8,24.4,8,26.7,8,28.9,8,31.1,8,33.3,8,35.6,8,37.8,8,40,8,42.2,8,44.4,8,46.7,8,48.9,8,80,8,100,8,124.4,8,-83.9,10.2,-74.9,10.2,-72.7,10.2,-70.4,10.2,-68.2,10.2,-66,10.2,-63.7,10.2,-61.5,10.2,-14.5,10.2,-12.3,10.2,-10.1,10.2,-7.8,10.2,-5.6,10.2,-3.4,10.2,-1.1,10.2,1.1,10.2,3.4,10.2,5.6,10.2,7.8,10.2,10.1,10.2,12.3,10.2,14.5,10.2,16.8,10.2,19,10.2,21.2,10.2,23.5,10.2,25.7,10.2,28,10.2,30.2,10.2,32.4,10.2,34.7,10.2,36.9,10.2,39.1,10.2,41.4,10.2,43.6,10.2,45.8,10.2,48.1,10.2,50.3,10.2,77.1,10.2,106.2,10.2,-85.5,12.4,-15.7,12.4,-13.5,12.4,-11.2,12.4,-9,12.4,-6.7,12.4,-4.5,12.4,-2.2,12.4,0,12.4,2.3,12.4,4.5,12.4,6.8,12.4,9,12.4,11.3,12.4,13.5,12.4,15.8,12.4,18,12.4,20.3,12.4,22.5,12.4,24.8,12.4,27,12.4,29.3,12.4,31.5,12.4,33.8,12.4,36,12.4,38.3,12.4,40.5,12.4,42.8,12.4,76.5,12.4,78.8,12.4,99,12.4,103.5,12.4,105.8,12.4,108,12.4,-91.1,14.6,-88.9,14.6,-86.6,14.6,-84.3,14.6,-15.9,14.6,-13.7,14.6,-11.4,14.6,-9.1,14.6,-6.8,14.6,-4.6,14.6,-2.3,14.6,0,14.6,2.3,14.6,4.6,14.6,6.8,14.6,9.1,14.6,11.4,14.6,13.7,14.6,15.9,14.6,18.2,14.6,20.5,14.6,22.8,14.6,25.1,14.6,27.3,14.6,29.6,14.6,31.9,14.6,34.2,14.6,36.5,14.6,38.7,14.6,41,14.6,43.3,14.6,45.6,14.6,47.8,14.6,75.2,14.6,77.5,14.6,79.7,14.6,98,14.6,100.3,14.6,102.5,14.6,104.8,14.6,107.1,14.6,-99.7,16.8,-97.5,16.8,-95.2,16.8,-92.9,16.8,-90.6,16.8,-14.9,16.8,-12.6,16.8,-10.3,16.8,-8,16.8,-5.7,16.8,-3.4,16.8,-1.1,16.8,1.1,16.8,3.4,16.8,5.7,16.8,8,16.8,10.3,16.8,12.6,16.8,14.9,16.8,17.2,16.8,19.5,16.8,21.8,16.8,24.1,16.8,26.4,16.8,28.7,16.8,31,16.8,33.2,16.8,35.5,16.8,37.8,16.8,44.7,16.8,47,16.8,49.3,16.8,51.6,16.8,74.5,16.8,76.8,16.8,79.1,16.8,81.4,16.8,95.2,16.8,97.5,16.8,99.7,16.8,102,16.8,104.3,16.8,106.6,16.8,120.4,16.8,-103.4,19,-101,19,-98.7,19,-96.4,19,-89.4,19,-70.8,19,-15.1,19,-12.8,19,-10.5,19,-8.1,19,-5.8,19,-3.5,19,-1.2,19,1.2,19,3.5,19,5.8,19,8.1,19,10.5,19,12.8,19,15.1,19,17.4,19,19.7,19,22.1,19,24.4,19,26.7,19,29,19,31.4,19,33.7,19,36,19,43,19,45.3,19,47.6,19,49.9,19,52.3,19,54.6,19,56.9,19,73.2,19,75.5,19,77.8,19,80.1,19,82.5,19,94.1,19,96.4,19,98.7,19,101,19,103.4,19,105.7,19,110.3,19,-104.7,21.2,-102.4,21.2,-100,21.2,-97.6,21.2,-88.2,21.2,-76.5,21.2,-15.3,21.2,-12.9,21.2,-10.6,21.2,-8.2,21.2,-5.9,21.2,-3.5,21.2,-1.2,21.2,1.2,21.2,3.5,21.2,5.9,21.2,8.2,21.2,10.6,21.2,12.9,21.2,15.3,21.2,17.6,21.2,20,21.2,22.4,21.2,24.7,21.2,27.1,21.2,29.4,21.2,31.8,21.2,34.1,21.2,36.5,21.2,41.2,21.2,43.5,21.2,45.9,21.2,48.2,21.2,50.6,21.2,52.9,21.2,55.3,21.2,57.6,21.2,71.8,21.2,74.1,21.2,76.5,21.2,78.8,21.2,81.2,21.2,83.5,21.2,85.9,21.2,92.9,21.2,95.3,21.2,97.6,21.2,100,21.2,102.4,21.2,104.7,21.2,107.1,21.2,-105.6,23.4,-103.2,23.4,-100.8,23.4,-98.4,23.4,-14.4,23.4,-12,23.4,-9.6,23.4,-7.2,23.4,-4.8,23.4,-2.4,23.4,0,23.4,2.4,23.4,4.8,23.4,7.2,23.4,9.6,23.4,12,23.4,14.4,23.4,16.8,23.4,19.2,23.4,21.6,23.4,24,23.4,26.4,23.4,28.8,23.4,31.2,23.4,33.6,23.4,40.8,23.4,43.2,23.4,45.6,23.4,48,23.4,50.4,23.4,52.8,23.4,55.2,23.4,57.6,23.4,69.6,23.4,72,23.4,74.4,23.4,76.8,23.4,79.2,23.4,81.6,23.4,84,23.4,86.4,23.4,88.8,23.4,91.2,23.4,93.6,23.4,96,23.4,98.4,23.4,100.8,23.4,103.2,23.4,105.6,23.4,108,23.4,110.4,23.4,112.8,23.4,115.2,23.4,-111.9,25.6,-107,25.6,-104.6,25.6,-102.2,25.6,-99.7,25.6,-97.3,25.6,-80.3,25.6,-14.6,25.6,-12.2,25.6,-9.7,25.6,-7.3,25.6,-4.9,25.6,-2.4,25.6,0,25.6,2.4,25.6,4.9,25.6,7.3,25.6,9.7,25.6,12.2,25.6,14.6,25.6,17,25.6,19.5,25.6,21.9,25.6,24.3,25.6,26.8,25.6,29.2,25.6,31.6,25.6,34.1,25.6,38.9,25.6,41.4,25.6,43.8,25.6,46.2,25.6,48.6,25.6,51.1,25.6,55.9,25.6,60.8,25.6,63.2,25.6,65.7,25.6,68.1,25.6,70.5,25.6,73,25.6,75.4,25.6,77.8,25.6,80.3,25.6,82.7,25.6,85.1,25.6,87.6,25.6,90,25.6,92.4,25.6,94.9,25.6,97.3,25.6,99.7,25.6,102.2,25.6,104.6,25.6,107,25.6,109.5,25.6,111.9,25.6,114.3,25.6,116.8,25.6,119.2,25.6,-113,27.8,-110.5,27.8,-108,27.8,-105.5,27.8,-103,27.8,-100.6,27.8,-98.1,27.8,-80.7,27.8,-11.2,27.8,-8.7,27.8,-6.2,27.8,-3.7,27.8,-1.2,27.8,1.2,27.8,3.7,27.8,6.2,27.8,8.7,27.8,11.2,27.8,13.7,27.8,16.1,27.8,18.6,27.8,21.1,27.8,23.6,27.8,26.1,27.8,28.6,27.8,31,27.8,36,27.8,38.5,27.8,41,27.8,43.4,27.8,45.9,27.8,48.4,27.8,53.4,27.8,55.9,27.8,58.3,27.8,60.8,27.8,63.3,27.8,65.8,27.8,68.3,27.8,70.8,27.8,73.2,27.8,75.7,27.8,78.2,27.8,80.7,27.8,83.2,27.8,85.7,27.8,88.1,27.8,90.6,27.8,93.1,27.8,95.6,27.8,98.1,27.8,100.6,27.8,103,27.8,105.5,27.8,108,27.8,110.5,27.8,113,27.8,115.4,27.8,117.9,27.8,120.4,27.8,-111.5,30,-109,30,-106.5,30,-103.9,30,-101.4,30,-98.9,30,-96.3,30,-93.8,30,-91.3,30,-83.7,30,-7.6,30,-5.1,30,-2.5,30,0,30,2.5,30,5.1,30,7.6,30,10.1,30,12.7,30,15.2,30,17.7,30,20.3,30,22.8,30,25.4,30,27.9,30,30.4,30,33,30,35.5,30,38,30,40.6,30,43.1,30,45.6,30,48.2,30,50.7,30,53.2,30,55.8,30,58.3,30,60.8,30,63.4,30,65.9,30,68.5,30,71,30,73.5,30,76.1,30,78.6,30,81.1,30,83.7,30,86.2,30,88.7,30,91.3,30,93.8,30,96.3,30,98.9,30,101.4,30,103.9,30,106.5,30,109,30,111.5,30,114.1,30,116.6,30,119.2,30,121.7,30,-114.8,32.2,-112.2,32.2,-109.6,32.2,-107,32.2,-104.3,32.2,-101.7,32.2,-99.1,32.2,-96.5,32.2,-93.9,32.2,-91.3,32.2,-88.7,32.2,-86.1,32.2,-83.5,32.2,-80.9,32.2,-7.8,32.2,-5.2,32.2,-2.6,32.2,0,32.2,2.6,32.2,5.2,32.2,7.8,32.2,10.4,32.2,13,32.2,20.9,32.2,36.5,32.2,39.1,32.2,41.7,32.2,44.3,32.2,47,32.2,49.6,32.2,52.2,32.2,54.8,32.2,57.4,32.2,60,32.2,62.6,32.2,65.2,32.2,67.8,32.2,70.4,32.2,73,32.2,75.7,32.2,78.3,32.2,80.9,32.2,83.5,32.2,86.1,32.2,88.7,32.2,91.3,32.2,93.9,32.2,96.5,32.2,99.1,32.2,101.7,32.2,104.3,32.2,107,32.2,109.6,32.2,112.2,32.2,114.8,32.2,117.4,32.2,120,32.2,130.4,32.2,-118.7,34.4,-116,34.4,-113.3,34.4,-110.7,34.4,-108,34.4,-105.3,34.4,-102.7,34.4,-100,34.4,-97.3,34.4,-94.7,34.4,-92,34.4,-89.3,34.4,-86.7,34.4,-84,34.4,-81.3,34.4,-78.7,34.4,-6.7,34.4,-4,34.4,-1.3,34.4,1.3,34.4,4,34.4,6.7,34.4,9.3,34.4,36,34.4,38.7,34.4,41.3,34.4,44,34.4,46.7,34.4,49.3,34.4,52,34.4,54.7,34.4,57.3,34.4,60,34.4,62.7,34.4,65.3,34.4,68,34.4,70.7,34.4,73.3,34.4,76,34.4,78.7,34.4,81.3,34.4,84,34.4,86.7,34.4,89.3,34.4,92,34.4,94.7,34.4,97.3,34.4,100,34.4,102.7,34.4,105.3,34.4,108,34.4,110.7,34.4,113.3,34.4,116,34.4,118.7,34.4,132,34.4,-119.5,36.6,-116.8,36.6,-114,36.6,-111.3,36.6,-108.5,36.6,-105.8,36.6,-103.1,36.6,-100.3,36.6,-97.6,36.6,-94.8,36.6,-92.1,36.6,-89.3,36.6,-86.6,36.6,-83.8,36.6,-81.1,36.6,-78.3,36.6,4.1,36.6,6.9,36.6,9.6,36.6,34.4,36.6,37.1,36.6,39.8,36.6,42.6,36.6,45.3,36.6,48.1,36.6,50.8,36.6,53.6,36.6,56.3,36.6,59.1,36.6,61.8,36.6,64.6,36.6,67.3,36.6,70.1,36.6,72.8,36.6,75.6,36.6,78.3,36.6,81.1,36.6,83.8,36.6,86.6,36.6,89.3,36.6,92.1,36.6,94.8,36.6,97.6,36.6,100.3,36.6,103.1,36.6,105.8,36.6,108.5,36.6,111.3,36.6,114,36.6,116.8,36.6,119.5,36.6,127.8,36.6,138.8,36.6,-120.9,38.8,-118.1,38.8,-115.3,38.8,-112.5,38.8,-109.7,38.8,-106.9,38.8,-104.1,38.8,-101.2,38.8,-98.4,38.8,-95.6,38.8,-92.8,38.8,-90,38.8,-87.2,38.8,-84.4,38.8,-81.6,38.8,-78.7,38.8,-75.9,38.8,-8.4,38.8,-5.6,38.8,-2.8,38.8,0,38.8,22.5,38.8,28.1,38.8,30.9,38.8,33.8,38.8,36.6,38.8,39.4,38.8,42.2,38.8,45,38.8,47.8,38.8,56.3,38.8,59.1,38.8,61.9,38.8,64.7,38.8,67.5,38.8,70.3,38.8,73.1,38.8,75.9,38.8,78.8,38.8,81.6,38.8,84.4,38.8,87.2,38.8,90,38.8,92.8,38.8,95.6,38.8,98.4,38.8,101.3,38.8,104.1,38.8,106.9,38.8,109.7,38.8,112.5,38.8,115.3,38.8,126.6,38.8,140.6,38.8,-121.5,41,-118.5,41,-115.6,41,-112.7,41,-109.8,41,-106.8,41,-103.9,41,-101,41,-98,41,-95.1,41,-92.2,41,-89.3,41,-86.3,41,-83.4,41,-80.5,41,-77.6,41,-74.6,41,-7.3,41,-4.4,41,-1.5,41,16.1,41,22,41,24.9,41,30.7,41,33.7,41,36.6,41,39.5,41,42.4,41,45.4,41,48.3,41,57.1,41,60,41,62.9,41,65.9,41,68.8,41,71.7,41,74.6,41,77.6,41,80.5,41,83.4,41,86.3,41,89.3,41,92.2,41,95.1,41,98,41,101,41,103.9,41,106.8,41,109.8,41,112.7,41,115.6,41,118.5,41,121.5,41,124.4,41,127.3,41,-122.5,43.2,-119.5,43.2,-116.5,43.2,-113.4,43.2,-110.4,43.2,-107.4,43.2,-104.4,43.2,-101.3,43.2,-98.3,43.2,-95.3,43.2,-92.3,43.2,-89.2,43.2,-86.2,43.2,-83.2,43.2,-80.2,43.2,-77.1,43.2,-74.1,43.2,-71.1,43.2,-7.6,43.2,-4.5,43.2,-1.5,43.2,1.5,43.2,10.6,43.2,13.6,43.2,19.7,43.2,22.7,43.2,25.7,43.2,40.8,43.2,43.9,43.2,46.9,43.2,52.9,43.2,56,43.2,59,43.2,62,43.2,65,43.2,68.1,43.2,71.1,43.2,74.1,43.2,77.1,43.2,80.2,43.2,83.2,43.2,86.2,43.2,89.2,43.2,92.3,43.2,95.3,43.2,98.3,43.2,101.3,43.2,104.4,43.2,107.4,43.2,110.4,43.2,113.4,43.2,116.5,43.2,119.5,43.2,122.5,43.2,125.5,43.2,128.6,43.2,131.6,43.2,140.7,43.2,143.7,43.2,-123.7,45.4,-120.5,45.4,-117.4,45.4,-114.3,45.4,-111.1,45.4,-108,45.4,-104.9,45.4,-101.7,45.4,-98.6,45.4,-95.5,45.4,-92.3,45.4,-89.2,45.4,-86.1,45.4,-83,45.4,-79.8,45.4,-76.7,45.4,-73.6,45.4,-70.4,45.4,-67.3,45.4,-64.2,45.4,-61,45.4,1.6,45.4,4.7,45.4,7.8,45.4,11,45.4,14.1,45.4,17.2,45.4,20.3,45.4,23.5,45.4,26.6,45.4,32.9,45.4,36,45.4,39.1,45.4,42.3,45.4,45.4,45.4,54.8,45.4,57.9,45.4,61,45.4,64.2,45.4,67.3,45.4,70.4,45.4,73.6,45.4,76.7,45.4,79.8,45.4,83,45.4,86.1,45.4,89.2,45.4,92.3,45.4,95.5,45.4,98.6,45.4,101.7,45.4,104.9,45.4,108,45.4,111.1,45.4,114.3,45.4,117.4,45.4,120.5,45.4,123.7,45.4,126.8,45.4,129.9,45.4,133,45.4,136.2,45.4,-121.1,47.6,-117.8,47.6,-114.5,47.6,-111.3,47.6,-108,47.6,-104.7,47.6,-101.5,47.6,-98.2,47.6,-94.9,47.6,-91.6,47.6,-88.4,47.6,-85.1,47.6,-81.8,47.6,-78.5,47.6,-75.3,47.6,-72,47.6,-68.7,47.6,-65.5,47.6,-58.9,47.6,-55.6,47.6,0,47.6,3.3,47.6,6.5,47.6,9.8,47.6,13.1,47.6,16.4,47.6,19.6,47.6,22.9,47.6,26.2,47.6,29.5,47.6,32.7,47.6,36,47.6,39.3,47.6,42.5,47.6,45.8,47.6,49.1,47.6,52.4,47.6,55.6,47.6,58.9,47.6,62.2,47.6,65.5,47.6,68.7,47.6,72,47.6,75.3,47.6,78.5,47.6,81.8,47.6,85.1,47.6,88.4,47.6,91.6,47.6,94.9,47.6,98.2,47.6,101.5,47.6,104.7,47.6,108,47.6,111.3,47.6,114.5,47.6,117.8,47.6,121.1,47.6,124.4,47.6,127.6,47.6,130.9,47.6,134.2,47.6,137.5,47.6,-125.7,49.8,-122.3,49.8,-118.9,49.8,-115.5,49.8,-112.1,49.8,-108.7,49.8,-105.3,49.8,-101.9,49.8,-98.5,49.8,-95.1,49.8,-91.7,49.8,-88.3,49.8,-84.9,49.8,-81.5,49.8,-78.1,49.8,-74.7,49.8,-71.3,49.8,-67.9,49.8,-57.7,49.8,3.4,49.8,6.8,49.8,10.2,49.8,13.6,49.8,17,49.8,20.4,49.8,23.8,49.8,27.2,49.8,30.6,49.8,34,49.8,37.4,49.8,40.8,49.8,44.2,49.8,47.5,49.8,50.9,49.8,54.3,49.8,57.7,49.8,61.1,49.8,64.5,49.8,67.9,49.8,71.3,49.8,74.7,49.8,78.1,49.8,81.5,49.8,84.9,49.8,88.3,49.8,91.7,49.8,95.1,49.8,98.5,49.8,101.9,49.8,105.3,49.8,108.7,49.8,112.1,49.8,115.5,49.8,118.9,49.8,122.3,49.8,125.7,49.8,129.1,49.8,132.5,49.8,135.8,49.8,139.2,49.8,142.6,49.8,-126.5,52,-123,52,-119.4,52,-115.8,52,-112.3,52,-108.7,52,-105.1,52,-101.6,52,-98,52,-94.5,52,-90.9,52,-87.3,52,-83.8,52,-76.6,52,-73.1,52,-69.5,52,-65.9,52,-62.4,52,-58.8,52,-8.9,52,-1.8,52,5.3,52,8.9,52,12.5,52,16,52,19.6,52,23.2,52,26.7,52,30.3,52,33.9,52,37.4,52,41,52,44.6,52,48.1,52,51.7,52,55.2,52,58.8,52,62.4,52,65.9,52,69.5,52,73.1,52,76.6,52,80.2,52,83.8,52,87.3,52,90.9,52,94.5,52,98,52,101.6,52,105.1,52,108.7,52,112.3,52,115.8,52,119.4,52,123,52,126.5,52,130.1,52,133.7,52,137.2,52,140.8,52,-127.5,54.2,-123.7,54.2,-120,54.2,-116.2,54.2,-112.5,54.2,-108.7,54.2,-105,54.2,-101.2,54.2,-97.5,54.2,-93.7,54.2,-90,54.2,-86.2,54.2,-82.5,54.2,-78.7,54.2,-75,54.2,-71.2,54.2,-67.5,54.2,-63.7,54.2,-60,54.2,-7.5,54.2,18.8,54.2,22.5,54.2,26.3,54.2,30,54.2,33.8,54.2,37.5,54.2,41.3,54.2,45,54.2,48.8,54.2,52.5,54.2,56.3,54.2,60,54.2,63.8,54.2,67.5,54.2,71.3,54.2,75,54.2,78.8,54.2,82.5,54.2,86.3,54.2,90,54.2,93.8,54.2,97.5,54.2,101.3,54.2,105,54.2,108.8,54.2,112.5,54.2,116.3,54.2,120,54.2,123.8,54.2,127.5,54.2,131.3,54.2,135,54.2,138.8,54.2,142.5,54.2,157.5,54.2,-128.6,56.4,-124.6,56.4,-120.7,56.4,-116.7,56.4,-112.7,56.4,-108.8,56.4,-104.8,56.4,-100.9,56.4,-96.9,56.4,-93,56.4,-89,56.4,-73.2,56.4,-69.2,56.4,-65.3,56.4,9.9,56.4,13.8,56.4,21.8,56.4,25.7,56.4,29.7,56.4,33.6,56.4,37.6,56.4,41.5,56.4,45.5,56.4,49.5,56.4,53.4,56.4,57.4,56.4,61.3,56.4,65.3,56.4,69.2,56.4,73.2,56.4,77.1,56.4,81.1,56.4,85.1,56.4,89,56.4,93,56.4,96.9,56.4,100.9,56.4,104.8,56.4,108.8,56.4,112.7,56.4,116.7,56.4,120.7,56.4,124.6,56.4,128.6,56.4,132.5,56.4,136.5,56.4,156.3,56.4,160.2,56.4,-158.8,58.6,-154.6,58.6,-137.6,58.6,-133.4,58.6,-129.2,58.6,-124.9,58.6,-120.7,58.6,-116.5,58.6,-112.2,58.6,-108,58.6,-103.8,58.6,-99.5,58.6,-95.3,58.6,-74.1,58.6,-69.9,58.6,-65.6,58.6,6.4,58.6,14.8,58.6,27.5,58.6,31.8,58.6,36,58.6,40.2,58.6,44.5,58.6,48.7,58.6,52.9,58.6,57.2,58.6,61.4,58.6,65.6,58.6,69.9,58.6,74.1,58.6,78.4,58.6,82.6,58.6,86.8,58.6,91.1,58.6,95.3,58.6,99.5,58.6,103.8,58.6,108,58.6,112.2,58.6,116.5,58.6,120.7,58.6,124.9,58.6,129.2,58.6,133.4,58.6,137.6,58.6,-162,60.8,-157.5,60.8,-153,60.8,-148.5,60.8,-144,60.8,-139.5,60.8,-135,60.8,-130.5,60.8,-126,60.8,-121.5,60.8,-117,60.8,-112.5,60.8,-108,60.8,-103.5,60.8,-99,60.8,-94.5,60.8,-76.5,60.8,-72,60.8,-45,60.8,9,60.8,13.5,60.8,22.5,60.8,27,60.8,31.5,60.8,36,60.8,40.5,60.8,45,60.8,49.5,60.8,54,60.8,58.5,60.8,63,60.8,67.5,60.8,72,60.8,76.5,60.8,81,60.8,85.5,60.8,90,60.8,94.5,60.8,99,60.8,103.5,60.8,108,60.8,112.5,60.8,117,60.8,121.5,60.8,126,60.8,130.5,60.8,135,60.8,139.5,60.8,144,60.8,148.5,60.8,153,60.8,166.5,60.8,171,60.8,-160.5,63,-155.7,63,-150.8,63,-145.9,63,-141.1,63,-136.2,63,-131.4,63,-126.5,63,-121.6,63,-116.8,63,-111.9,63,-107,63,-102.2,63,-97.3,63,-92.4,63,-68.1,63,-48.6,63,-43.8,63,9.7,63,14.6,63,24.3,63,29.2,63,34.1,63,38.9,63,43.8,63,48.6,63,53.5,63,58.4,63,63.2,63,68.1,63,73,63,77.8,63,82.7,63,87.6,63,92.4,63,97.3,63,102.2,63,107,63,111.9,63,116.8,63,121.6,63,126.5,63,131.4,63,136.2,63,141.1,63,145.9,63,150.8,63,155.7,63,160.5,63,165.4,63,170.3,63,175.1,63,-169.6,65.2,-164.3,65.2,-159.1,65.2,-153.9,65.2,-148.7,65.2,-143.5,65.2,-138.3,65.2,-133,65.2,-127.8,65.2,-122.6,65.2,-117.4,65.2,-112.2,65.2,-107,65.2,-101.7,65.2,-96.5,65.2,-91.3,65.2,-86.1,65.2,-80.9,65.2,-75.7,65.2,-70.4,65.2,-65.2,65.2,-60,65.2,-54.8,65.2,-49.6,65.2,-44.3,65.2,-39.1,65.2,-33.9,65.2,-28.7,65.2,-23.5,65.2,-18.3,65.2,-13,65.2,-7.8,65.2,-2.6,65.2,2.6,65.2,7.8,65.2,23.5,65.2,39.1,65.2,-174.3,67.4,-168.6,67.4,-162.9,67.4,-157.1,67.4,-151.4,67.4,-145.7,67.4,-140,67.4,-134.3,67.4,-128.6,67.4,-122.9,67.4,-117.1,67.4,-111.4,67.4,-105.7,67.4,-100,67.4,-94.3,67.4,-88.6,67.4,-82.9,67.4,-77.1,67.4,-71.4,67.4,-65.7,67.4,-60,67.4,-54.3,67.4,-48.6,67.4,-42.9,67.4,-37.1,67.4,-31.4,67.4,-25.7,67.4,-20,67.4,-14.3,67.4,-8.6,67.4,-2.9,67.4,2.9,67.4,8.6,67.4,42.9,67.4,-161.1,69.6,-154.7,69.6,-148.4,69.6,-142.1,69.6,-129.5,69.6,-110.5,69.6,-104.2,69.6,-97.9,69.6,-91.6,69.6,-85.3,69.6,-72.6,69.6,-53.7,69.6,-47.4,69.6,-41.1,69.6,-34.7,69.6,-28.4,69.6,22.1,69.6,28.4,69.6,72.6,69.6,78.9,69.6,85.3,69.6,91.6,69.6,97.9,69.6,104.2,69.6,110.5,69.6,116.8,69.6,123.2,69.6,129.5,69.6,135.8,69.6,142.1,69.6,148.4,69.6,154.7,69.6,173.7,69.6,-123.5,71.8,-116.5,71.8,-109.4,71.8,-95.3,71.8,-88.2,71.8,-81.2,71.8,-52.9,71.8,-45.9,71.8,-38.8,71.8,-31.8,71.8,-24.7,71.8,52.9,71.8,74.1,71.8,81.2,71.8,88.2,71.8,95.3,71.8,102.4,71.8,109.4,71.8,116.5,71.8,123.5,71.8,144.7,71.8,-124,74,-92,74,-52,74,-44,74,-36,74,-28,74,92,74,100,74,108,74,-115.4,76.2,-60,76.2,-50.8,76.2,-41.5,76.2,-32.3,76.2,-23.1,76.2,106.2,76.2,-103.6,78.4,-92.7,78.4,-81.8,78.4,-70.9,78.4,-60,78.4,-49.1,78.4,-38.2,78.4,-27.3,78.4,16.4,78.4,103.6,78.4];
-const R=Math.PI/180;
-const durban=[31.0,-29.9];
-const ports=[['Qingdao',120.3,36.1],['Shanghai',121.5,31.2],['Kaohsiung',120.3,22.6],['Ho Chi Minh City',106.7,10.8],['Jebel Ali',55.0,25.0],['Jeddah',39.2,21.5],['Umm Qasr',47.9,30.0],['Mundra',69.7,22.8],['Karachi',67.0,24.8],['Callao',-77.1,-12.0],['Montreal',-73.6,45.5],['Pointe-Noire',11.9,-4.8],['Dakar',-17.4,14.7],['Beira',34.8,-19.8],['Lusaka',28.3,-15.4],['Lubumbashi',27.5,-11.7]];
-const vec=(lo,la)=>[Math.cos(la*R)*Math.cos(lo*R),Math.cos(la*R)*Math.sin(lo*R),Math.sin(la*R)];
-const pts=[];for(let i=0;i<D.length;i+=2)pts.push(vec(D[i],D[i+1]));
-const dv=vec(...durban);
-const P=Object.fromEntries(ports.map(p=>[p[0],p]));const pairs=[...ports.map(p=>['Durban',p[0]]),['Qingdao','Pointe-Noire'],['Shanghai','Montreal'],['Jebel Ali','Dakar'],['Kaohsiung','Callao'],['Karachi','Beira'],['Montreal','Dakar'],['Ho Chi Minh City','Jeddah']];P.Durban=['Durban',...durban];
-const arcs=pairs.map(([fa,fb])=>{const dv=vec(P[fa][1],P[fa][2]),p=P[fb];const b=vec(p[1],p[2]);const om=Math.acos(clamp(dv[0]*b[0]+dv[1]*b[1]+dv[2]*b[2],-1,1));const n=48,pts=[];for(let i=0;i<=n;i++){const t=i/n,s1=Math.sin((1-t)*om)/Math.sin(om),s2=Math.sin(t*om)/Math.sin(om),h=1+Math.min(.22,om*.12)*Math.sin(Math.PI*t);pts.push([(dv[0]*s1+b[0]*s2)*h,(dv[1]*s1+b[1]*s2)*h,(dv[2]*s1+b[2]*s2)*h])}return{name:p[0],v:b,pts,ph:Math.random()}});
-let size=0,dpr=1;
-const ro=new ResizeObserver(()=>{dpr=Math.min(2,devicePixelRatio||1);size=cv.clientWidth;cv.width=size*dpr;cv.height=size*dpr});ro.observe(cv);
-let gvis=true;const gio=new IntersectionObserver(e=>gvis=e[0].isIntersecting);gio.observe(cv);
-const tilt=-12*R;
-function proj(v,lam){const cl=Math.cos(lam),sl=Math.sin(lam);const x=v[0]*cl+v[1]*sl,y=-v[0]*sl+v[1]*cl,z=v[2];const ct=Math.cos(tilt),st=Math.sin(tilt);return[y,z*ct-x*st,x*ct+z*st]}
-function globe(t){
- if(gvis&&size){
-  const c=cx,S=size,r=S*.42,o=S/2,lam=(RM?durban[0]-20:durban[0]-25+t*.004)*R;
-  c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,S,S);
-  const g=c.createRadialGradient(o-r*.35,o-r*.4,r*.1,o,o,r);g.addColorStop(0,'#34302d');g.addColorStop(1,'#1a1918');
-  c.fillStyle=g;c.beginPath();c.arc(o,o,r,0,7);c.fill();
-  c.strokeStyle='rgba(156,143,134,.35)';c.lineWidth=1;c.stroke();
-  const ds=Math.max(1.6,S/280);
-  for(const v of pts){const[x,y,z]=proj(v,lam);if(z<0)continue;c.globalAlpha=.25+.75*z;c.fillStyle=z>.55?'#a8968a':'#847266';c.fillRect(o+x*r-ds/2,o-y*r-ds/2,ds,ds)}
-  c.globalAlpha=1;
-  const T=t/1000;
-  c.lineWidth=Math.max(1,S/420);
-  for(const a of arcs){const ph=((T*.18+a.ph)%1.4);const end=Math.min(1,ph)*a.pts.length;const st=Math.max(0,ph-.55)*a.pts.length;
-   c.beginPath();let on=false;
-   for(let i=Math.floor(st);i<end;i++){const[x,y,z]=proj(a.pts[i],lam);const hz=z>-.08;if(hz){on?c.lineTo(o+x*r,o-y*r):c.moveTo(o+x*r,o-y*r);on=true}else on=false}
-   c.strokeStyle='rgba(244,240,236,.7)';c.stroke();
-   const[px,py,pz]=proj(a.v,lam);
-   if(pz>0){c.fillStyle='#f4f0ec';c.globalAlpha=.4+.6*pz;c.beginPath();c.arc(o+px*r,o-py*r,Math.max(1.8,S/240),0,7);c.fill();
-    if(pz>.35&&S>300&&!['Lusaka','Lubumbashi','Beira','Shanghai','Kaohsiung','Umm Qasr','Mundra','Jeddah'].includes(a.name)){c.font=`500 ${Math.max(11,S/44)}px -apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif`;c.fillStyle='#cfc3b9';c.fillText(a.name,o+px*r+7,o-py*r+4)}
-    c.globalAlpha=1}
-  }
-  const[dx,dy,dz]=proj(dv,lam);
-  if(dz>0){const pr=(T%2)/2;c.strokeStyle=`rgba(244,240,236,${.8*(1-pr)})`;c.beginPath();c.arc(o+dx*r,o-dy*r,4+pr*S/30,0,7);c.stroke();c.fillStyle='#f4f0ec';c.beginPath();c.arc(o+dx*r,o-dy*r,Math.max(3,S/130),0,7);c.fill();
-   c.font=`600 ${Math.max(12,S/38)}px -apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif`;c.fillText('Durban',o+dx*r+10,o-dy*r+18)}
+const prog=el=>{const r=el.getBoundingClientRect();return clamp(-r.top/(r.height-innerHeight),0,1)};
+function tick(){
+ for(const s of scenes){
+  const r=s.el.getBoundingClientRect();
+  if(r.bottom<-50||r.top>innerHeight+50)continue;
+  const p=RM?.5:prog(s.el);s.p+=(p-s.p)*.18;
+  s.bar.style.width=(s.p*100)+'%';
+  const d=s.v.duration;
+  if(d&&!s.v.seeking){const tt=s.p*(d-.05);if(Math.abs(s.v.currentTime-tt)>.03)s.v.currentTime=tt}
+  s.v.style.objectPosition=s.pos(s.v.currentTime||0,d,s.v);
  }
- if(!RM)requestAnimationFrame(globe);
+ requestAnimationFrame(tick);
 }
-if(RM){setTimeout(()=>globe(0),200);addEventListener('resize',()=>setTimeout(()=>globe(0),100))}else requestAnimationFrame(globe);
+requestAnimationFrame(tick);
 
-/* quote form */
 $('quote').addEventListener('submit',e=>{
  e.preventDefault();
  const v=id=>$(id).value.trim();
  if(!v('f-name')||!v('f-email')){$('sent').textContent='Please add your name and email so we can reply.';return}
- const body=`Name: ${v('f-name')}\nCompany: ${v('f-company')}\nEmail: ${v('f-email')}\nPhone: ${v('f-phone')}\nService: ${v('f-service')}\nFrom: ${v('f-from')}\nTo: ${v('f-to')}\n\nCargo details:\n${v('f-msg')}`;
+ const body=`Name: ${v('f-name')}\nCompany: ${v('f-company')}\nEmail: ${v('f-email')}\nPhone: ${v('f-phone')}\nService: ${v('f-service')}\nFrom: ${v('f-from')}\nTo: ${v('f-to')}\n\nDetails:\n${v('f-msg')}`;
  location.href=`mailto:kacey@africanseasfreight.co.za?subject=${encodeURIComponent('Quote request: '+v('f-service'))}&body=${encodeURIComponent(body)}`;
  $('sent').textContent='Your email app should open with the request filled in. If it does not, email kacey@africanseasfreight.co.za.';
 });
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
