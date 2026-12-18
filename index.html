@@ -14,7 +14,7 @@
 <style>
 :root{color-scheme:dark;--abyss:#0A2328;--deep:#0F3A40;--sea:#7FB2AC;--brass:#C9A66B;--brass2:#E2C48E;--taupe:#847266;--shell:#F4F0EC;--ink:#15110E;
 --serif:"Cormorant Garamond",Cormorant,Garamond,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Helvetica Neue",Arial,sans-serif;
---g:max(5vw,18px);--glass:rgba(255,255,255,.09);--line:rgba(255,255,255,.18);--blur:saturate(150%) blur(18px)}
+--g:max(5vw,18px);--glass:rgba(255,255,255,.07);--line:rgba(255,255,255,.18);--blur:saturate(120%) blur(8px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--abyss);color:var(--shell);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -28,6 +28,7 @@ p{margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding-inline:var(--g)}
 .band{padding-block:clamp(80px,11vw,150px)}
 .lede{font-size:clamp(17px,1.35vw,19px);color:rgba(244,240,236,.86);max-width:56ch}
+.pane{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.13);border-radius:22px}
 .glass{background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 24px 60px rgba(0,0,0,.28);border-radius:22px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;text-decoration:none;font:600 15px/1 var(--sans);border:1px solid rgba(255,255,255,.35);color:var(--shell);background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .25s,color .25s,border-color .25s;cursor:pointer}
 .btn:hover,.btn:focus-visible{background:var(--shell);color:var(--ink);border-color:var(--shell)}
@@ -203,7 +204,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
 footer .brand span{color:var(--shell);font-size:18px}
 footer .brand img{width:34px;height:34px}
 
-@media(max-width:700px){:root{--blur:saturate(140%) blur(12px)}}
+@media(max-width:700px){:root{--blur:saturate(120%) blur(7px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.scene{height:auto}.stage{position:relative;height:70vh}.cards{position:relative}.card{height:auto;padding-block:24px}}
 </style>
 </head>
@@ -226,16 +227,16 @@ footer .brand img{width:34px;height:34px}
 <main>
 <section class="hero" id="home">
  <img class="poster" src="assets/hero.jpg" alt="">
- <video id="herovid" autoplay muted loop playsinline preload="auto" poster="assets/hero.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video>
+ <video id="herovid" autoplay muted loop playsinline preload="auto" poster="assets/hero.jpg" aria-hidden="true"><source src="assets/hero-m.mp4" type="video/mp4" media="(max-aspect-ratio: 3/4)"><source src="assets/hero.mp4" type="video/mp4"></video>
  <div class="wrap">
   <h1>Global freight, personally handled.</h1>
   <p class="lede">Sea freight, cross-border trucking, customs clearance and licensed fuel supply, run from our Durban head office for clients around the world.</p>
   <div class="cta"><a class="btn gold" href="#contact">Request a quote</a><a class="btn" href="#sea">See what we do</a></div>
   <nav class="chips" aria-label="Our services">
-   <a class="glass" href="#sea"><b>Sea freight</b><small>Imports and exports</small></a>
-   <a class="glass" href="#road"><b>Road freight</b><small>Across borders</small></a>
-   <a class="glass" href="#fuel"><b>Fuel supply</b><small>Licensed wholesaler</small></a>
-   <a class="glass" href="#services"><b>Clearance</b><small>Customs and documents</small></a>
+   <a class="pane" href="#sea"><b>Sea freight</b><small>Imports and exports</small></a>
+   <a class="pane" href="#road"><b>Road freight</b><small>Across borders</small></a>
+   <a class="pane" href="#fuel"><b>Fuel supply</b><small>Licensed wholesaler</small></a>
+   <a class="pane" href="#services"><b>Clearance</b><small>Customs and documents</small></a>
   </nav>
  </div>
 </section>
@@ -247,7 +248,7 @@ footer .brand img{width:34px;height:34px}
    <p class="lede" style="margin-top:26px">We plan and run shipments between ports and cities around the world for traders, miners, equipment dealers and manufacturers. Your cargo does not have to pass through South Africa: we move it from wherever it is to wherever it needs to be.</p>
    <p class="lede">One team books the vessel, arranges the trucks, prepares the documents and clears the goods. You deal with people who know your shipment from the first quote to the final delivery.</p>
   </div>
-  <div class="pic"><img src="assets/port.webp" alt="Container cranes at a port at sunset" loading="lazy"><div class="glass"><b>Head office in Durban</b><small>Next to Africa's busiest container port</small></div></div>
+  <div class="pic"><img src="assets/port-1600.webp" srcset="assets/port-1600.webp 1600w, assets/port.webp 3840w" sizes="(max-width: 700px) 250vw, 100vw" alt="Container cranes at a port at sunset" loading="lazy"><div class="glass"><b>Head office in Durban</b><small>Next to Africa's busiest container port</small></div></div>
  </div>
 </section>
 
@@ -255,7 +256,7 @@ footer .brand img{width:34px;height:34px}
 <section class="scene sea" id="sea" aria-label="Sea freight">
  <div class="stage">
   <img src="assets/ship.jpg" alt="" aria-hidden="true">
-  <video id="shipvid" muted playsinline preload="auto" poster="assets/ship.jpg" aria-hidden="true"><source src="assets/ship.mp4" type="video/mp4"></video>
+  <video id="shipvid" muted playsinline preload="auto" poster="assets/ship.jpg" aria-hidden="true"><source src="assets/ship-m.mp4" type="video/mp4" media="(max-aspect-ratio: 3/4)"><source src="assets/ship.mp4" type="video/mp4"></video>
   <div class="meter"><span>Sea freight</span><span class="ln"><i id="seabar"></i></span><span>Arrival</span></div>
  </div>
  <div class="cards">
@@ -315,7 +316,7 @@ footer .brand img{width:34px;height:34px}
 </section>
 
 <section class="fuel band" id="fuel">
- <img src="assets/fuel.webp" alt="A white fuel tanker truck on a highway" loading="lazy">
+ <img src="assets/fuel-1600.webp" srcset="assets/fuel-1600.webp 1600w, assets/fuel.webp 3840w" sizes="(max-width: 700px) 250vw, 100vw" alt="A white fuel tanker truck on a highway" loading="lazy">
  <div class="wrap">
   <div class="glass">
    <h2>Licensed fuel supply, delivered in bulk.</h2>
@@ -328,16 +329,16 @@ footer .brand img{width:34px;height:34px}
 </section>
 
 <section class="svc band" id="services">
- <img src="assets/cranes.webp" alt="" loading="lazy">
+ <img src="assets/cranes-1600.webp" srcset="assets/cranes-1600.webp 1600w, assets/cranes.webp 3840w" sizes="(max-width: 700px) 250vw, 100vw" alt="" loading="lazy">
  <div class="wrap">
   <div class="head"><h2>What we do</h2><p>Freight forwarding and the work around it, handled by one team wherever your cargo is.</p></div>
   <div class="grid">
-   <article class="glass"><svg viewBox="0 0 48 48"><path d="M6 30h36l-5 9H11z"/><path d="M12 30V20h10v10M24 30V16h10v14"/><path d="M4 43c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2 4-2 8-2"/></svg><h3>Sea freight</h3><p>Container bookings from ports worldwide on the major lines, for full and shared loads, with flat racks and open tops for oversized cargo.</p></article>
-   <article class="glass"><svg viewBox="0 0 48 48"><rect x="4" y="14" width="26" height="18" rx="1"/><path d="M30 20h8l6 7v5H30z"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/></svg><h3>Road freight</h3><p>Cross-border trucking, including to Zimbabwe, Zambia and the DRC, plus container haulage to and from the port.</p></article>
-   <article class="glass"><svg viewBox="0 0 48 48"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 28h14M18 34h8"/></svg><h3>Imports and clearance</h3><p>Cargo brought in from suppliers anywhere in the world, booked at origin, cleared through customs on arrival and delivered.</p></article>
-   <article class="glass"><svg viewBox="0 0 48 48"><path d="M6 36h22v-8H14l-4 8"/><path d="M28 28l8-14 6 4-4 8"/><circle cx="11" cy="40" r="3"/><circle cx="23" cy="40" r="3"/></svg><h3>Machinery and vehicle exports</h3><p>Earthmoving equipment, trucks and motorcycles collected from auctions and suppliers, then lashed, packed and shipped.</p></article>
-   <article class="glass"><svg viewBox="0 0 48 48"><path d="M24 6c6 9 12 15 12 22a12 12 0 0 1-24 0c0-7 6-13 12-22z"/><path d="M19 30a5 5 0 0 0 5 5"/></svg><h3>Fuel supply</h3><p>Diesel and other petroleum products supplied in bulk under our wholesale licence, for fleets, mines, farms and industry.</p></article>
-   <article class="glass"><svg viewBox="0 0 48 48"><path d="M6 40h36M10 40V18l14-10 14 10v22"/><path d="M18 40V28h12v12"/></svg><h3>Packing and storage</h3><p>Container stuffing, lashing and short-term storage arranged through trusted depots near the port.</p></article>
+   <article class="pane"><svg viewBox="0 0 48 48"><path d="M6 30h36l-5 9H11z"/><path d="M12 30V20h10v10M24 30V16h10v14"/><path d="M4 43c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2 4-2 8-2"/></svg><h3>Sea freight</h3><p>Container bookings from ports worldwide on the major lines, for full and shared loads, with flat racks and open tops for oversized cargo.</p></article>
+   <article class="pane"><svg viewBox="0 0 48 48"><rect x="4" y="14" width="26" height="18" rx="1"/><path d="M30 20h8l6 7v5H30z"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/></svg><h3>Road freight</h3><p>Cross-border trucking, including to Zimbabwe, Zambia and the DRC, plus container haulage to and from the port.</p></article>
+   <article class="pane"><svg viewBox="0 0 48 48"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 28h14M18 34h8"/></svg><h3>Imports and clearance</h3><p>Cargo brought in from suppliers anywhere in the world, booked at origin, cleared through customs on arrival and delivered.</p></article>
+   <article class="pane"><svg viewBox="0 0 48 48"><path d="M6 36h22v-8H14l-4 8"/><path d="M28 28l8-14 6 4-4 8"/><circle cx="11" cy="40" r="3"/><circle cx="23" cy="40" r="3"/></svg><h3>Machinery and vehicle exports</h3><p>Earthmoving equipment, trucks and motorcycles collected from auctions and suppliers, then lashed, packed and shipped.</p></article>
+   <article class="pane"><svg viewBox="0 0 48 48"><path d="M24 6c6 9 12 15 12 22a12 12 0 0 1-24 0c0-7 6-13 12-22z"/><path d="M19 30a5 5 0 0 0 5 5"/></svg><h3>Fuel supply</h3><p>Diesel and other petroleum products supplied in bulk under our wholesale licence, for fleets, mines, farms and industry.</p></article>
+   <article class="pane"><svg viewBox="0 0 48 48"><path d="M6 40h36M10 40V18l14-10 14 10v22"/><path d="M18 40V28h12v12"/></svg><h3>Packing and storage</h3><p>Container stuffing, lashing and short-term storage arranged through trusted depots near the port.</p></article>
   </div>
  </div>
 </section>
@@ -359,10 +360,10 @@ footer .brand img{width:34px;height:34px}
  <div class="wrap">
   <div class="head"><h2>Around the world</h2><p>Ports and inland cities we have moved cargo to and from. If yours is not listed, ask us: if a ship or a truck can reach it, we can route it.</p></div>
   <div class="regions">
-   <div class="glass"><h3>Asia</h3><ul><li>Qingdao</li><li>Tianjin</li><li>Shanghai</li><li>Kaohsiung</li><li>Ho Chi Minh City</li></ul></div>
-   <div class="glass"><h3>Middle East and India</h3><ul><li>Jebel Ali</li><li>Jeddah</li><li>Umm Qasr</li><li>Mundra</li><li>Karachi</li></ul></div>
-   <div class="glass"><h3>Americas</h3><ul><li>Montreal</li><li>Callao</li></ul></div>
-   <div class="glass"><h3>Africa</h3><ul><li>Pointe-Noire</li><li>Dakar</li><li>Beira</li><li>Lusaka <span>by road</span></li><li>Lubumbashi <span>by road</span></li></ul></div>
+   <div class="pane"><h3>Asia</h3><ul><li>Qingdao</li><li>Tianjin</li><li>Shanghai</li><li>Kaohsiung</li><li>Ho Chi Minh City</li></ul></div>
+   <div class="pane"><h3>Middle East and India</h3><ul><li>Jebel Ali</li><li>Jeddah</li><li>Umm Qasr</li><li>Mundra</li><li>Karachi</li></ul></div>
+   <div class="pane"><h3>Americas</h3><ul><li>Montreal</li><li>Callao</li></ul></div>
+   <div class="pane"><h3>Africa</h3><ul><li>Pointe-Noire</li><li>Dakar</li><li>Beira</li><li>Lusaka <span>by road</span></li><li>Lubumbashi <span>by road</span></li></ul></div>
   </div>
  </div>
 </section>
@@ -371,10 +372,10 @@ footer .brand img{width:34px;height:34px}
  <div class="wrap">
   <div class="head"><h2>How a shipment runs</h2><p>A clear path from your first message to delivery.</p></div>
   <ol class="steps">
-   <li class="glass"><h3>Tell us what is moving</h3><p>Cargo, size, weight, origin and destination. Photos help for machinery.</p></li>
-   <li class="glass"><h3>Receive a clear quote</h3><p>Freight, port costs and haulage itemised, with carrier surcharges shown as they are.</p></li>
-   <li class="glass"><h3>We book and prepare</h3><p>Space on the vessel or truck, the documents and the customs entries, done before the cut-off.</p></li>
-   <li class="glass"><h3>Shipped and delivered</h3><p>We track the cargo, keep you updated and release the documents on arrival.</p></li>
+   <li class="pane"><h3>Tell us what is moving</h3><p>Cargo, size, weight, origin and destination. Photos help for machinery.</p></li>
+   <li class="pane"><h3>Receive a clear quote</h3><p>Freight, port costs and haulage itemised, with carrier surcharges shown as they are.</p></li>
+   <li class="pane"><h3>We book and prepare</h3><p>Space on the vessel or truck, the documents and the customs entries, done before the cut-off.</p></li>
+   <li class="pane"><h3>Shipped and delivered</h3><p>We track the cargo, keep you updated and release the documents on arrival.</p></li>
   </ol>
  </div>
 </section>
@@ -390,16 +391,16 @@ footer .brand img{width:34px;height:34px}
 </section>
 
 <section class="contact band" id="contact">
- <img src="assets/port.webp" alt="" loading="lazy">
+ <img src="assets/port-1600.webp" srcset="assets/port-1600.webp 1600w, assets/port.webp 3840w" sizes="(max-width: 700px) 250vw, 100vw" alt="" loading="lazy">
  <div class="wrap">
   <div>
    <h2>Let us move it for you.</h2>
    <p class="lede">Send us the details of your cargo or fuel order and we will come back to you with a route and a quote.</p>
    <div class="info">
-    <div class="glass"><small>Email</small><a href="mailto:kacey@africanseasfreight.co.za">kacey@africanseasfreight.co.za</a></div>
-    <div class="glass"><small>Office</small><a href="tel:+27314671210">+27 31 467 1210</a></div>
-    <div class="glass"><small>Mobile</small><a href="tel:+27614205467">+27 61 420 5467</a></div>
-    <div class="glass"><small>Head office</small><span>519 Marine Drive, Bluff, Durban 4052, South Africa</span></div>
+    <div class="pane"><small>Email</small><a href="mailto:kacey@africanseasfreight.co.za">kacey@africanseasfreight.co.za</a></div>
+    <div class="pane"><small>Office</small><a href="tel:+27314671210">+27 31 467 1210</a></div>
+    <div class="pane"><small>Mobile</small><a href="tel:+27614205467">+27 61 420 5467</a></div>
+    <div class="pane"><small>Head office</small><span>519 Marine Drive, Bluff, Durban 4052, South Africa</span></div>
    </div>
   </div>
   <form id="quote" class="glass" novalidate>
@@ -443,7 +444,7 @@ if(RM){const h=$('herovid');h.removeAttribute('autoplay');h.pause()}
 
 /* scroll-scrubbed video scenes */
 const scenes=[
- {el:$('sea'),v:$('shipvid'),bar:$('seabar'),pos:()=>'62% 50%',p:0,t:0},
+ {el:$('sea'),v:$('shipvid'),bar:$('seabar'),pos:(t,d,v)=>/-m\.mp4/.test(v.currentSrc)?'50% 50%':'62% 50%',p:0,t:0},
  {el:$('road'),v:$('truckvid'),bar:$('roadbar'),pos:(t,d,v)=>{
    const box=v.clientWidth,ih=v.clientHeight,iw=ih*16/9;if(iw<=box)return '50% 50%';
    const f=clamp(.32+.68*(t/3.2),0,1),x=clamp((f*iw-box/2)/(iw-box),0,1);return (x*100).toFixed(1)+'% 50%'},p:0,t:0}
